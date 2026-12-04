@@ -1,4 +1,4 @@
-| [Previous: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) | [Next: All chapters](./) |
+| [Previous: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) | [Next: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) |
 | --- | ---: |
 
 # 028 - Write Clear Titles for Web Pages
@@ -331,5 +331,5 @@ Keep the title and visible heading related, but do not assume they have to use e
 - Use `&amp;` for an ampersand in HTML title text.
 - Search results may display wording that differs from the page title.
 
-| [Previous: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) | [Next: All chapters](./) |
+| [Previous: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) | [Next: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) |
 | --- | ---: |
