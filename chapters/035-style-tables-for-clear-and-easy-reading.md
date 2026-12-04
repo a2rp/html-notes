@@ -1,4 +1,4 @@
-| [Previous: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) | [Next: All chapters](./) |
+| [Previous: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) | [Next: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) |
 | --- | ---: |
 
 # 035 - Style Tables for Clear and Easy Reading
@@ -410,5 +410,5 @@ Keep the table easy to scan even when no pointer is present. Use color and hover
 - Use hover and focus styles only as extra visual cues.
 - Keep colors readable and the table clear without pointer interactions.
 
-| [Previous: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) | [Next: All chapters](./) |
+| [Previous: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) | [Next: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) |
 | --- | ---: |
