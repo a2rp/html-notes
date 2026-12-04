@@ -1,4 +1,4 @@
-| [Previous: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) | [Next: All chapters](./) |
+| [Previous: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) | [Next: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) |
 | --- | ---: |
 
 # 076 - Choose the Right HTML Input Type
@@ -458,5 +458,5 @@ Review a sample account form that uses a number input for a phone, a text input 
 - Hidden values can be inspected and changed, so verify them on the server.
 - File selection needs a suitable form encoding and a server that handles the upload.
 
-| [Previous: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) | [Next: All chapters](./) |
+| [Previous: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) | [Next: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) |
 | --- | ---: |
