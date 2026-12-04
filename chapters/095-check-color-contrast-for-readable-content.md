@@ -1,4 +1,4 @@
-| [Previous: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) | [Next: All chapters](./) |
+| [Previous: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) | [Next: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) |
 | --- | ---: |
 
 # 095 - Check Color Contrast for Readable Content
@@ -375,5 +375,5 @@ Build a dashboard card with a title, chart legend, status badge, button, and hel
 - Use words, shapes, underlines, or patterns so color is not the only cue.
 - Contrast checkers help find issues, but a page still needs a visual and interaction review.
 
-| [Previous: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) | [Next: All chapters](./) |
+| [Previous: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) | [Next: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) |
 | --- | ---: |
