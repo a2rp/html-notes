@@ -1,4 +1,4 @@
-| [Previous: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) | [Next: All chapters](./) |
+| [Previous: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) | [Next: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) |
 | --- | ---: |
 
 # 093 - Organize Pages with Meaningful Landmarks
@@ -382,5 +382,5 @@ Review one of your pages. Identify any missing, repeated, unlabeled, or unnecess
 - Do not add landmarks everywhere or repeat roles that semantic HTML already provides.
 - Review the page outline and navigate it with assistive technology when available.
 
-| [Previous: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) | [Next: All chapters](./) |
+| [Previous: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) | [Next: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) |
 | --- | ---: |
