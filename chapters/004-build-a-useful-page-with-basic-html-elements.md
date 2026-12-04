@@ -281,5 +281,5 @@ One answer is:
 - View source shows loaded markup. Inspect shows the current page structure and styles.
 - Make lasting edits in the source file, then save and refresh the browser.
 
-| [Previous: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) | [All chapters](./) |
+| [Previous: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) | [Next: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) |
 | --- | ---: |
