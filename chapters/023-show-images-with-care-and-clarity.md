@@ -1,4 +1,4 @@
-| [Previous: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) | [Next: All chapters](./) |
+| [Previous: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) | [Next: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) |
 | --- | ---: |
 
 # 023 - Show Images with Care and Clarity
@@ -403,5 +403,5 @@ Use image files that you are allowed to use. Check every image path in the brows
 - An image inside an anchor can act as a link. Its alternative text should make the destination clear when needed.
 - Check paths, filenames, and formats when an image fails to load.
 
-| [Previous: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) | [Next: All chapters](./) |
+| [Previous: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) | [Next: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) |
 | --- | ---: |
