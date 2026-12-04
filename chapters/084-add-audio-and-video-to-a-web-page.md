@@ -1,4 +1,4 @@
-| [Previous: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) | [Next: All chapters](./) |
+| [Previous: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) | [Next: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) |
 | --- | ---: |
 
 # 084 - Add Audio and Video to a Web Page
@@ -321,5 +321,5 @@ Build a page with one audio recording and one video. Include controls, captions 
 - Check media paths, file encoding, and server media types when playback fails.
 - A hosted player in an iframe needs a valid embed URL and a descriptive title.
 
-| [Previous: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) | [Next: All chapters](./) |
+| [Previous: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) | [Next: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) |
 | --- | ---: |
