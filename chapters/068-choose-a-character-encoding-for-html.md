@@ -1,4 +1,4 @@
-| [Previous: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) | [Next: All chapters](./) |
+| [Previous: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) | [Next: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) |
 | --- | ---: |
 
 # 068 - Choose a Character Encoding for HTML
@@ -234,5 +234,5 @@ Create an HTML page with a correct doctype, a root language, a UTF-8 declaration
 - The `lang` attribute describes content language. It does not select the file encoding.
 - Fonts and devices can affect how a valid character is drawn.
 
-| [Previous: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) | [Next: All chapters](./) |
+| [Previous: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) | [Next: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) |
 | --- | ---: |
