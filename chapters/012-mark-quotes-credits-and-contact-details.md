@@ -366,5 +366,5 @@ Use your own names and sentences. Check that each element describes the content 
 - Prefer the natural text direction for right-to-left writing instead of reversing it.
 - Choose each element for the role of its content, not just for its default appearance.
 
-| [Previous: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) | [Next: All chapters](./) |
+| [Previous: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) | [Next: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) |
 | --- | ---: |
