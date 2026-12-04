@@ -1,4 +1,4 @@
-| [Previous: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) | [Next: All chapters](./) |
+| [Previous: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) | [Next: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) |
 | --- | ---: |
 
 # 083 - Create Scalable Graphics with SVG
@@ -357,5 +357,5 @@ Create a simple field guide icon using a 100 by 100 viewBox. Display it at two d
 - Use a separate SVG file in `<img>` when you only need to display it; use inline SVG when you need to work with individual shapes.
 - SVG and canvas solve related drawing problems, but they keep graphics in different forms.
 
-| [Previous: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) | [Next: All chapters](./) |
+| [Previous: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) | [Next: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) |
 | --- | ---: |
