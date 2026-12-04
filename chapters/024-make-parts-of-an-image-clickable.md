@@ -1,4 +1,4 @@
-| [Previous: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) | [Next: All chapters](./) |
+| [Previous: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) | [Next: Set Background Images with CSS](025-set-background-images-with-css.md) |
 | --- | ---: |
 
 # 024 - Make Parts of an Image Clickable
@@ -366,5 +366,5 @@ Use an image whose regions are easy to identify. Measure the hotspot boundaries 
 - Add ordinary links beside the image map so visitors can choose the same destinations another way.
 - Test the coordinates whenever the displayed image size changes.
 
-| [Previous: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) | [Next: All chapters](./) |
+| [Previous: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) | [Next: Set Background Images with CSS](025-set-background-images-with-css.md) |
 | --- | ---: |
