@@ -402,5 +402,5 @@ After writing the page, list each formatting element you used and explain what i
 - Use headings, paragraphs, and lists for page structure. Formatting elements do not replace them.
 - Choose markup for meaning. Use CSS when you only need to change appearance.
 
-| [Previous: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) | [Next: All chapters](./) |
+| [Previous: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) | [Next: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) |
 | --- | ---: |
