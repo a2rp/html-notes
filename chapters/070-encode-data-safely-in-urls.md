@@ -1,4 +1,4 @@
-| [Previous: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) | [Next: All chapters](./) |
+| [Previous: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) | [Next: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) |
 | --- | ---: |
 
 # 070 - Encode Data Safely in URLs
@@ -323,5 +323,5 @@ Create a page with three intentionally incorrect URL examples: an unencoded ampe
 - Use forms or URL APIs to encode changing values instead of assembling query strings by hand.
 - Percent-encoding is not encryption, validation, or a reason to expose secrets in query strings.
 
-| [Previous: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) | [Next: All chapters](./) |
+| [Previous: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) | [Next: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) |
 | --- | ---: |
