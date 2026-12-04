@@ -463,5 +463,5 @@ The page language belongs on the `html` element. Each attribute belongs inside i
 - `title` can provide a hint, but essential information should be visible in the page.
 - A boolean attribute takes effect when it is present.
 
-| [Previous: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) | [Next: All chapters](./) |
+| [Previous: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) | [Next: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) |
 | --- | ---: |
