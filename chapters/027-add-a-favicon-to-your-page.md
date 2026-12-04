@@ -1,4 +1,4 @@
-| [Previous: Choose Images for Different Screens](026-choose-images-for-different-screens.md) | [Next: All chapters](./) |
+| [Previous: Choose Images for Different Screens](026-choose-images-for-different-screens.md) | [Next: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) |
 | --- | ---: |
 
 # 027 - Give Your Site a Recognizable Tab Icon
@@ -302,5 +302,5 @@ Use a small set of shapes and colors. Keep the icon files named clearly, check e
 - A simple, high-contrast icon is easier to recognize at small sizes.
 - Keep a descriptive page title and check the file path and browser cache when an icon does not update.
 
-| [Previous: Choose Images for Different Screens](026-choose-images-for-different-screens.md) | [Next: All chapters](./) |
+| [Previous: Choose Images for Different Screens](026-choose-images-for-different-screens.md) | [Next: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) |
 | --- | ---: |
