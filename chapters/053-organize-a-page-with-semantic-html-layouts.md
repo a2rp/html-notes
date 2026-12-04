@@ -1,4 +1,4 @@
-| [Previous: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) | [Next: All chapters](./) |
+| [Previous: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) | [Next: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) |
 | --- | ---: |
 
 # 053 - Organize a Page with Semantic HTML Layouts
@@ -495,5 +495,5 @@ Create a page with a navigation row, a main and aside layout, and a card collect
 - Use details and summary for optional content visitors can open and close.
 - A CSS framework can help with prepared styles, but it does not replace understanding layout.
 
-| [Previous: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) | [Next: All chapters](./) |
+| [Previous: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) | [Next: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) |
 | --- | ---: |
