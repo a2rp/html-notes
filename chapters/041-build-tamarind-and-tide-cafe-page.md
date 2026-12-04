@@ -1,4 +1,4 @@
-| [Previous: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) | [Next: All chapters](./) |
+| [Previous: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) | [Next: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) |
 | --- | ---: |
 
 # 041 - Build a Coastal Cafe Page for Tamarind and Tide
@@ -912,5 +912,5 @@ Copy this complete HTML document into `tamarind-and-tide/index.html`:
 - The layout adapts to narrow screens and keyboard focus is visible.
 - No outside image, script, package, or service is needed to open the page.
 
-| [Previous: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) | [Next: All chapters](./) |
+| [Previous: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) | [Next: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) |
 | --- | ---: |
