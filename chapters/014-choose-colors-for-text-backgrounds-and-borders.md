@@ -419,5 +419,5 @@ Use your own color choices and wording. Check the page on both light and dark pa
 - Transparent colors blend with whatever is behind them.
 - Choose readable foreground and background colors, and never use color as the only way to communicate meaning.
 
-| [Previous: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) | [Next: All chapters](./) |
+| [Previous: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) | [Next: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) |
 | --- | ---: |
