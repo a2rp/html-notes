@@ -1,4 +1,4 @@
-| [Previous: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) | [Next: All chapters](./) |
+| [Previous: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) | [Next: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) |
 | --- | ---: |
 
 # 061 - Build a Thoughtful Blog with Semantic HTML
@@ -1261,5 +1261,5 @@ Choose a different subject for the journal and create a consistent design system
 - The content fits a narrow screen without horizontal scrolling.
 - All text and examples are original to this project.
 
-| [Previous: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) | [Next: All chapters](./) |
+| [Previous: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) | [Next: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) |
 | --- | ---: |
