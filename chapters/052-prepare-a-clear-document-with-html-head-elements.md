@@ -1,4 +1,4 @@
-| [Previous: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) | [Next: All chapters](./) |
+| [Previous: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) | [Next: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) |
 | --- | ---: |
 
 # 052 - Prepare a Clear Document with HTML Head Elements
@@ -305,5 +305,5 @@ Create a small example with a base URL and three relative links. Write the full 
 - `<base>` changes how relative URLs are resolved and is rarely needed in a small site.
 - Put visible content such as headings and paragraphs in the body.
 
-| [Previous: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) | [Next: All chapters](./) |
+| [Previous: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) | [Next: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) |
 | --- | ---: |
