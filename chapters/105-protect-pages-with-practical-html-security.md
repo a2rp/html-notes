@@ -1,4 +1,4 @@
-| [Previous: Build Reusable HTML Components](104-build-reusable-html-components.md) | [Next: All chapters](./) |
+| [Previous: Build Reusable HTML Components](104-build-reusable-html-components.md) | [Next: Make Forms Faster and More Helpful](106-make-forms-faster-and-more-helpful.md) |
 | --- | ---: |
 
 # 105 - Protect Pages with Practical HTML Security
@@ -304,5 +304,5 @@ Create a page that loads its script from a same-origin file and uses a restricti
 - Validate data and enforce permissions on the server.
 - Keep private secrets out of browser-delivered code.
 
-| [Previous: Build Reusable HTML Components](104-build-reusable-html-components.md) | [Next: All chapters](./) |
+| [Previous: Build Reusable HTML Components](104-build-reusable-html-components.md) | [Next: Make Forms Faster and More Helpful](106-make-forms-faster-and-more-helpful.md) |
 | --- | ---: |
