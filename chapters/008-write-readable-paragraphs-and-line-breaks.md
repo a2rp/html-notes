@@ -558,5 +558,5 @@ The source line breaks in the first two sentences do not guarantee separate visi
 - Keep inline elements such as `strong`, `em`, and `a` inside a paragraph when they add meaning to its text.
 - Use CSS for visual spacing and layout.
 
-| [Previous: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) | [Next: All chapters](./) |
+| [Previous: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) | [Next: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) |
 | --- | ---: |
