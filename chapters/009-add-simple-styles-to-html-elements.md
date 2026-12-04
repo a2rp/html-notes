@@ -491,5 +491,5 @@ The CSS property and value use a colon, and separate declarations use semicolons
 - Use HTML elements for their meaning, not only for their default appearance.
 - Inline styles are useful for small examples; repeated styling is easier to manage in a stylesheet.
 
-| [Previous: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) | [Next: All chapters](./) |
+| [Previous: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) | [Next: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) |
 | --- | ---: |
