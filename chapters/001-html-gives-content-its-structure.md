@@ -414,9 +414,3 @@ Read this fragment and answer the questions below it:
 - Attributes add information in an element's opening tag.
 - Void elements such as `img`, `br`, and `meta` do not have closing tags.
 - A browser reads HTML to build and display the page structure.
-
----
-
-## Reference
-
-The topic scope was informed by [W3Schools - HTML Introduction](https://www.w3schools.com/html/html_intro.asp). The explanations, chapter title, examples, practice tasks, and wording in these notes were written independently.
