@@ -1,4 +1,4 @@
-| [Previous: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) | [Next: All chapters](./) |
+| [Previous: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) | [Next: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) |
 | --- | ---: |
 
 # 046 - Build a City Nature Walks Landing Page
@@ -744,5 +744,5 @@ h1 {
 - The layout works on a narrow screen and visible keyboard focus is present.
 - The project opens without external assets, scripts, packages, or services.
 
-| [Previous: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) | [Next: All chapters](./) |
+| [Previous: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) | [Next: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) |
 | --- | ---: |
