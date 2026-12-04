@@ -1,4 +1,4 @@
-| [Previous: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) | [Next: All chapters](./) |
+| [Previous: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) | [Next: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) |
 | --- | ---: |
 
 # 058 - Build the Afterlight Observatory Homepage
@@ -1089,5 +1089,5 @@ h3 {
 - Keyboard users can skip to main content and see focus on links.
 - The page works without an external image, font, script, package, or framework.
 
-| [Previous: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) | [Next: All chapters](./) |
+| [Previous: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) | [Next: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) |
 | --- | ---: |
