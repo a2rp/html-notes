@@ -362,5 +362,5 @@ Use original labels and wording. Compare the paired examples and explain which H
 - A transparent color blends with what is behind it.
 - Check text and background contrast rather than assuming HSL lightness guarantees readability.
 
-| [Previous: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) | [Next: All chapters](./) |
+| [Previous: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) | [Next: Connect HTML Pages to CSS](018-connect-html-pages-to-css-stylesheets.md) |
 | --- | ---: |
