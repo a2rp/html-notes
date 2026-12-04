@@ -1,4 +1,4 @@
-| [Previous: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) | [Next: All chapters](./) |
+| [Previous: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) | [Next: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) |
 | --- | ---: |
 
 # 097 - Request a Location with Care
@@ -377,5 +377,5 @@ Use `watchPosition()` to display updates only after the visitor presses Start. A
 - Use `clearWatch()` to stop continuous updates.
 - Offer a manual alternative and do not collect or share location unexpectedly.
 
-| [Previous: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) | [Next: All chapters](./) |
+| [Previous: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) | [Next: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) |
 | --- | ---: |
