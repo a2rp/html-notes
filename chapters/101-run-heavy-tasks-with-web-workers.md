@@ -1,4 +1,4 @@
-| [Previous: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) | [Next: All chapters](./) |
+| [Previous: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) | [Next: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) |
 | --- | ---: |
 
 # 101 - Run Heavy Tasks with Web Workers
@@ -349,5 +349,5 @@ Send a long text string to a worker. Return the character count, word count, and
 - Use `terminate()` to stop a worker, then create a new worker for later work.
 - Use workers for suitable longer tasks, not for every small calculation.
 
-| [Previous: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) | [Next: All chapters](./) |
+| [Previous: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) | [Next: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) |
 | --- | ---: |
