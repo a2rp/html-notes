@@ -8,21 +8,7 @@ The chapters are written for independent study. Follow them in order, try the ex
 
 Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gives-content-its-structure.md). Each chapter includes its main idea and prerequisites, then explains a focused topic with examples. Many chapters also include exercises and coding challenges to help you apply what you learned.
 
-## Course map
-
-The 107 chapters progress through these areas:
-
-- Chapters 001 to 013 - HTML foundations, document structure, text, and a first small page
-- Chapters 014 to 028 - colors, CSS connections, links, images, favicons, and page titles
-- Chapters 029 to 042 - tables, lists, and small content projects
-- Chapters 043 to 058 - grouping content, attributes, page actions, file paths, layout, and responsive design
-- Chapters 059 to 072 - code display, semantic elements, interactive elements, text encoding, performance, and metadata
-- Chapters 073 to 081 - forms, controls, validation, progress indicators, and a form project
-- Chapters 082 to 089 - canvas, SVG, audio, video, captions, and a media project
-- Chapters 090 to 095 - accessibility, ARIA, keyboard use, landmarks, skip links, and color contrast
-- Chapters 096 to 107 - browser APIs, drag and drop, popovers, storage, workers, server events, DOM, components, security, advanced forms, and XML-style syntax
-
-## All chapters
+## Chapters
 - [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gives-content-its-structure.md)
 - [Chapter 002 - Practice Building and Reading an HTML Page](chapters/002-practice-building-and-reading-an-html-page.md)
 - [Chapter 003 - Write and Preview Your First HTML File](chapters/003-write-and-preview-your-first-html-file.md)
