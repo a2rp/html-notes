@@ -1,4 +1,4 @@
-| [Previous: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) | [Next: All chapters](./) |
+| [Previous: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) | [Next: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) |
 | --- | ---: |
 
 # 045 - Name Unique Page Destinations with HTML IDs
@@ -267,5 +267,5 @@ Create a paragraph with the ID `status-message`. Write a small JavaScript snippe
 - Use classes for repeated styles and IDs for specific targets.
 - JavaScript can find one element with `document.getElementById()`.
 
-| [Previous: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) | [Next: All chapters](./) |
+| [Previous: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) | [Next: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) |
 | --- | ---: |
