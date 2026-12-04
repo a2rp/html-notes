@@ -392,5 +392,5 @@ The `html`, `h1`, `p`, and `strong` elements now have matching tags. The `img` e
 - HTML tag names are case-insensitive, and lowercase is the clearest convention.
 - The browser turns the nested element structure into a document tree.
 
-| [Previous: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) | [All chapters](./) |
+| [Previous: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) | [Next: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) |
 | --- | ---: |
