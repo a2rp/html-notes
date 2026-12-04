@@ -1,4 +1,4 @@
-| [Previous: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) | [Next: All chapters](./) |
+| [Previous: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) | [Next: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) |
 | --- | ---: |
 
 # 091 - Add Helpful ARIA to HTML Interfaces
@@ -373,5 +373,5 @@ Inspect a sample page containing a mismatched `aria-expanded` value, a missing d
 - Keep referenced IDs valid and do not hide focusable content with `aria-hidden="true"`.
 - Test keyboard behavior and assistive technology output. Good ARIA cannot fix broken interaction.
 
-| [Previous: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) | [Next: All chapters](./) |
+| [Previous: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) | [Next: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) |
 | --- | ---: |
