@@ -1,4 +1,4 @@
-| [Previous: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) | [Next: All chapters](./) |
+| [Previous: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) | [Next: Choose Images for Different Screens](026-choose-images-for-different-screens.md) |
 | --- | ---: |
 
 # 025 - Set Background Images with CSS
@@ -433,5 +433,5 @@ Use an original or properly licensed image and keep it in your project. If the i
 - Use `<img>` with useful `alt` text when the image carries important information.
 - Test the background at different sizes and avoid stretching that distorts the image.
 
-| [Previous: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) | [Next: All chapters](./) |
+| [Previous: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) | [Next: Choose Images for Different Screens](026-choose-images-for-different-screens.md) |
 | --- | ---: |
