@@ -1,4 +1,4 @@
-| [Previous: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) | [Next: All chapters](./) |
+| [Previous: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) | [Next: Request a Location with Care](097-request-a-location-with-care.md) |
 | --- | ---: |
 
 # 096 - Use Browser APIs to Add Web Features
@@ -340,5 +340,5 @@ Create a short HTML page that explains one browser API and one third-party API y
 - Explain sensitive features and request permission only when needed.
 - Keep private keys and sensitive data out of public frontend code.
 
-| [Previous: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) | [Next: All chapters](./) |
+| [Previous: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) | [Next: Request a Location with Care](097-request-a-location-with-care.md) |
 | --- | ---: |
