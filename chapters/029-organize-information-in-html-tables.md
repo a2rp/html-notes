@@ -1,4 +1,4 @@
-| [Previous: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) | [Next: All chapters](./) |
+| [Previous: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) | [Next: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) |
 | --- | ---: |
 
 # 029 - Organize Information in HTML Tables
@@ -387,5 +387,5 @@ Use clear labels and keep each value under the heading it belongs to. Read each 
 - Use CSS for table appearance and do not use tables to arrange page layout.
 - Check wide tables on narrow screens and make all information reachable.
 
-| [Previous: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) | [Next: All chapters](./) |
+| [Previous: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) | [Next: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) |
 | --- | ---: |
