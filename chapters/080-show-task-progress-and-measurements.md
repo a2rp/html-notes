@@ -1,4 +1,4 @@
-| [Previous: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) | [Next: All chapters](./) |
+| [Previous: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) | [Next: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) |
 | --- | ---: |
 
 # 080 - Show Task Progress and Measurements
@@ -257,5 +257,5 @@ Build a five-step lesson counter with a button. Each click should increase the p
 - Add a label and readable status text. Do not rely only on the bar's color or appearance.
 - Application code must update a progress value when a task advances.
 
-| [Previous: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) | [Next: All chapters](./) |
+| [Previous: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) | [Next: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) |
 | --- | ---: |
