@@ -417,5 +417,5 @@ Use your own name, colors, and wording. Check the page in a browser and confirm 
 - Transparent colors blend with the background behind them.
 - Use visible labels and readable text so color is never the only way to understand a page.
 
-| [Previous: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) | [Next: All chapters](./) |
+| [Previous: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) |
 | --- | ---: |
