@@ -1,4 +1,4 @@
-| [Previous: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) | [Next: All chapters](./) |
+| [Previous: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) | [Next: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) |
 | --- | ---: |
 
 # 078 - Control Form Actions with Input Attributes
@@ -278,5 +278,5 @@ Write a form with `action`, `method`, `target`, and `enctype`. Add submit inputs
 - POST does not encrypt information. Use HTTPS and process data safely.
 - Each destination and submission behavior must be supported by the receiving server.
 
-| [Previous: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) | [Next: All chapters](./) |
+| [Previous: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) | [Next: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) |
 | --- | ---: |
