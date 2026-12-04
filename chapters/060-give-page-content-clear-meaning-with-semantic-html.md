@@ -1,4 +1,4 @@
-| [Previous: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) | [Next: All chapters](./) |
+| [Previous: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) | [Next: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) |
 | --- | ---: |
 
 # 060 - Give Page Content Clear Meaning with Semantic HTML
@@ -386,5 +386,5 @@ Take a page you have already made. Replace generic wrappers only where a semanti
 - Use `<mark>` for contextually relevant text, and `<details>` with `<summary>` for a native disclosure.
 - Semantic HTML describes meaning; CSS controls appearance.
 
-| [Previous: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) | [Next: All chapters](./) |
+| [Previous: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) | [Next: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) |
 | --- | ---: |
