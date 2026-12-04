@@ -1,4 +1,4 @@
-| [Previous: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) | [Next: All chapters](./) |
+| [Previous: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) | [Next: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) |
 | --- | ---: |
 
 # 056 - Build Page Grids with CSS Grid
@@ -539,5 +539,5 @@ Build a page with a two-column main layout, a responsive card gallery, and a nav
 - Keep the HTML reading order meaningful even when the visual grid changes.
 - Use Grid for two-dimensional layouts and Flexbox for one-direction groups.
 
-| [Previous: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) | [Next: All chapters](./) |
+| [Previous: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) | [Next: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) |
 | --- | ---: |
