@@ -1,4 +1,4 @@
-| [Previous: Set Background Images with CSS](025-set-background-images-with-css.md) | [Next: All chapters](./) |
+| [Previous: Set Background Images with CSS](025-set-background-images-with-css.md) | [Next: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) |
 | --- | ---: |
 
 # 026 - Choose Images for Different Screens
@@ -372,5 +372,5 @@ Use original or properly licensed image files. Keep each set of alternatives foc
 - Use a regular `<img>` when one source is enough, and `<picture>` when you need art direction or format choices.
 - Test every source path, crop, and viewport size.
 
-| [Previous: Set Background Images with CSS](025-set-background-images-with-css.md) | [Next: All chapters](./) |
+| [Previous: Set Background Images with CSS](025-set-background-images-with-css.md) | [Next: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) |
 | --- | ---: |
