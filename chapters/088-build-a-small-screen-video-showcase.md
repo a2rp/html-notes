@@ -1,4 +1,4 @@
-| [Previous: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) | [Next: All chapters](./) |
+| [Previous: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) | [Next: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) |
 | --- | ---: |
 
 # 088 - Build a Small-Screen Video Showcase
@@ -357,5 +357,5 @@ Create a complete page with two embedded videos. Give each iframe a unique, desc
 - Privacy-enhanced embeds still connect to a third-party service.
 - Check embed permissions, provide useful text alternatives, and test the published page.
 
-| [Previous: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) | [Next: All chapters](./) |
+| [Previous: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) | [Next: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) |
 | --- | ---: |
