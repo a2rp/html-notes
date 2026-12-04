@@ -430,5 +430,5 @@ The `h1` introduces the page. `Garden beds` and `Watering` are peer sections, so
 - Keep heading text useful, concise, and descriptive.
 - The `title` element labels the browser tab, while `h1` introduces the visible page content.
 
-| [Previous: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) | [Next: All chapters](./) |
+| [Previous: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) | [Next: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) |
 | --- | ---: |
