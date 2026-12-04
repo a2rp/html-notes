@@ -1,4 +1,4 @@
-| [Previous: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) | [Next: All chapters](./) |
+| [Previous: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) | [Next: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) |
 | --- | ---: |
 
 # 044 - Reuse Styles with HTML Classes
@@ -359,5 +359,5 @@ Build a reading card with a heading, description, and link. Use one shared card 
 - Use a class for shared styles and an ID for one unique target.
 - JavaScript can also select elements by class, but CSS is the focus of this chapter.
 
-| [Previous: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) | [Next: All chapters](./) |
+| [Previous: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) | [Next: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) |
 | --- | ---: |
