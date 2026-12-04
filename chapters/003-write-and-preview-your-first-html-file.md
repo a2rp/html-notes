@@ -206,5 +206,5 @@ Inspect the filename shown by your file manager or editor. Make sure it is reall
 - The browser tab title comes from `title`; the visible page heading comes from an element in `body`.
 - A simple local HTML page can be opened directly in a browser.
 
-| [Previous: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) | [All chapters](./) |
+| [Previous: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) | [Next: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) |
 | --- | ---: |
