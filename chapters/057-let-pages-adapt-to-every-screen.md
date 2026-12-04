@@ -1,4 +1,4 @@
-| [Previous: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) | [Next: All chapters](./) |
+| [Previous: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) | [Next: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) |
 | --- | ---: |
 
 # 057 - Let Pages Adapt to Every Screen
@@ -434,5 +434,5 @@ Take a page you have already built and test it at narrow, medium, and wide width
 - Media queries should respond when the content needs a different layout.
 - Test in between breakpoints, with zoom, and with keyboard navigation.
 
-| [Previous: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) | [Next: All chapters](./) |
+| [Previous: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) | [Next: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) |
 | --- | ---: |
