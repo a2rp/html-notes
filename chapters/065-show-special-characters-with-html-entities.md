@@ -1,4 +1,4 @@
-| [Previous: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) | [Next: All chapters](./) |
+| [Previous: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) | [Next: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) |
 | --- | ---: |
 
 # 065 - Show Special Characters with HTML Entities
@@ -308,5 +308,5 @@ Review a page that uses repeated `&nbsp;` references for spacing. Replace the vi
 - Escape ampersands in HTML attribute values, including query strings.
 - Use CSS for layout and safe DOM methods for untrusted text.
 
-| [Previous: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) | [Next: All chapters](./) |
+| [Previous: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) | [Next: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) |
 | --- | ---: |
