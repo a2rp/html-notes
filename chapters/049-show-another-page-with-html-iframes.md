@@ -1,4 +1,4 @@
-| [Previous: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) | [Next: All chapters](./) |
+| [Previous: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) | [Next: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) |
 | --- | ---: |
 
 # 049 - Show Another Page with HTML Iframes
@@ -329,5 +329,5 @@ Make a checklist for a proposed external iframe. Include its source, title, resp
 - `sandbox` restricts embedded behavior and can also prevent features from working.
 - Use an iframe only when a separate document needs to appear inside the page.
 
-| [Previous: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) | [Next: All chapters](./) |
+| [Previous: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) | [Next: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) |
 | --- | ---: |
