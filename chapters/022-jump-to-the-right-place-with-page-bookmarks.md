@@ -1,4 +1,4 @@
-| [Previous: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) | [Next: All chapters](./) |
+| [Previous: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) | [Next: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) |
 | --- | ---: |
 
 # 022 - Jump to the Right Place with Page Bookmarks
@@ -325,5 +325,5 @@ Use original section names such as garden map, quiet hours, plant care, accessib
 - A contents navigation and a return-to-top link can make long pages easier to explore.
 - Use clear link text, preserve keyboard focus, and consider target spacing when a fixed header covers a section.
 
-| [Previous: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) | [Next: All chapters](./) |
+| [Previous: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) | [Next: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) |
 | --- | ---: |
