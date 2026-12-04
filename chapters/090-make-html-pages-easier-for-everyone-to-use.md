@@ -1,4 +1,4 @@
-| [Previous: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) | [Next: All chapters](./) |
+| [Previous: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) | [Next: Add Helpful ARIA to HTML Interfaces](091-add-helpful-aria-to-html-interfaces.md) |
 | --- | ---: |
 
 # 090 - Make HTML Pages Easier for Everyone to Use
@@ -523,5 +523,5 @@ Review one of your earlier HTML pages. Check its language, title, headings, link
 - Prefer native HTML before adding ARIA.
 - Combine automated checks with keyboard, zoom, and human review.
 
-| [Previous: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) | [Next: All chapters](./) |
+| [Previous: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) | [Next: Add Helpful ARIA to HTML Interfaces](091-add-helpful-aria-to-html-interfaces.md) |
 | --- | ---: |
