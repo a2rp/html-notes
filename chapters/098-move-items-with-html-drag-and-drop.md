@@ -1,4 +1,4 @@
-| [Previous: Request a Location with Care](097-request-a-location-with-care.md) | [Next: All chapters](./) |
+| [Previous: Request a Location with Care](097-request-a-location-with-care.md) | [Next: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) |
 | --- | ---: |
 
 # 098 - Move Items with HTML Drag and Drop
@@ -400,5 +400,5 @@ Accept plain text from a drag operation. Trim it, set a reasonable length limit,
 - Include an equivalent button or form control so visitors do not have to drag.
 - Test with keyboard, mouse, touch, and the browsers your visitors use.
 
-| [Previous: Request a Location with Care](097-request-a-location-with-care.md) | [Next: All chapters](./) |
+| [Previous: Request a Location with Care](097-request-a-location-with-care.md) | [Next: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) |
 | --- | ---: |
