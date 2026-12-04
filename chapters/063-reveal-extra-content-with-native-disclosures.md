@@ -1,4 +1,4 @@
-| [Previous: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) | [Next: All chapters](./) |
+| [Previous: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) | [Next: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) |
 | --- | ---: |
 
 # 063 - Reveal Extra Content with Native Disclosures
@@ -442,5 +442,5 @@ Build a small FAQ and test it with a keyboard. Make sure each summary clearly de
 - Use JavaScript with the `toggle` event only when other behavior needs to respond.
 - Keep required information visible and write specific summaries.
 
-| [Previous: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) | [Next: All chapters](./) |
+| [Previous: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) | [Next: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) |
 | --- | ---: |
