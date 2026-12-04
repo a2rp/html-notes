@@ -1,3 +1,6 @@
+| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
+| --- | ---: |
+
 # 002 - Practice Building and Reading an HTML Page
 
 **Course section:** HTML foundations  

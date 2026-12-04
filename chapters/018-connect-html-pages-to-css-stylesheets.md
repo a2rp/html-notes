@@ -1,3 +1,6 @@
+| [Previous: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) | [Next: Build a Home for Original Words](019-build-a-home-for-original-words.md) |
+| --- | ---: |
+
 # 018 - Connect HTML Pages to CSS Stylesheets
 
 **Course section:** HTML foundations

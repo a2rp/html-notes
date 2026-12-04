@@ -1,3 +1,6 @@
+| [Previous: Connect HTML Pages to CSS Stylesheets](018-connect-html-pages-to-css-stylesheets.md) | [Next: All chapters](./) |
+| --- | ---: |
+
 # 019 - Build a Home for Original Words
 
 **Course section:** HTML project

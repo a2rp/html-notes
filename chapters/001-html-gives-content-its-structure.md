@@ -1,3 +1,6 @@
+| [Previous: All chapters](./) | [Next: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) |
+| --- | ---: |
+
 # 001 - HTML Gives Content Its Structure
 
 **Course section:** HTML foundations  

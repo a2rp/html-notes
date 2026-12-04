@@ -1,3 +1,6 @@
+| [Previous: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) | [Next: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) |
+| --- | ---: |
+
 # 011 - Give Words Meaning with HTML Text Formatting
 
 **Course section:** HTML foundations

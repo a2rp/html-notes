@@ -1,3 +1,6 @@
+| [Previous: Choose Colors for Text, Backgrounds, and Borders](014-choose-colors-for-text-backgrounds-and-borders.md) | [Next: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) |
+| --- | ---: |
+
 # 015 - Mix Red, Green, and Blue into CSS Colors
 
 **Course section:** HTML foundations

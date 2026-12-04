@@ -1,3 +1,6 @@
+| [Previous: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) | [Next: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) |
+| --- | ---: |
+
 # 009 - Add Simple Styles to HTML Elements
 
 **Course section:** HTML foundations

@@ -1,3 +1,6 @@
+| [Previous: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) | [Next: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) |
+| --- | ---: |
+
 # 003 - Write and Preview Your First HTML File
 
 **Course section:** HTML foundations  

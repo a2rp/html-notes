@@ -1,3 +1,6 @@
+| [Previous: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) | [Next: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) |
+| --- | ---: |
+
 # 006 - Add Information to Elements with Attributes
 
 **Course section:** HTML foundations

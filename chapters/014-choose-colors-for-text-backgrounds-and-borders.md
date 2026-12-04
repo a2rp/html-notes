@@ -1,3 +1,6 @@
+| [Previous: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) | [Next: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) |
+| --- | ---: |
+
 # 014 - Choose Colors for Text, Backgrounds, and Borders
 
 **Course section:** HTML foundations

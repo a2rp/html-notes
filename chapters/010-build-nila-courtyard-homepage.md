@@ -1,3 +1,6 @@
+| [Previous: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) | [Next: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) |
+| --- | ---: |
+
 # 010 - Build a Cafe Homepage for Nila Courtyard
 
 **Course section:** First HTML project

@@ -1,3 +1,6 @@
+| [Previous: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) | [Next: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) |
+| --- | ---: |
+
 # 012 - Use HTML Elements for Quotes, Credits, and Contact Details
 
 **Course section:** HTML foundations

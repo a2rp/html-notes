@@ -1,3 +1,6 @@
+| [Previous: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) | [Next: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) |
+| --- | ---: |
+
 # 007 - Build a Clear Page Outline with Headings
 
 **Course section:** HTML foundations

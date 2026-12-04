@@ -1,3 +1,6 @@
+| [Previous: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) |
+| --- | ---: |
+
 # 016 - Read and Build Hexadecimal Colors
 
 **Course section:** HTML foundations

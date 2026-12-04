@@ -1,3 +1,6 @@
+| [Previous: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) | [Next: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) |
+| --- | ---: |
+
 # 008 - Write Readable Paragraphs and Line Breaks
 
 **Course section:** HTML foundations

@@ -1,3 +1,6 @@
+| [Previous: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) | [Next: Connect HTML Pages to CSS Stylesheets](018-connect-html-pages-to-css-stylesheets.md) |
+| --- | ---: |
+
 # 017 - Build Color Families with HSL Values
 
 **Course section:** HTML foundations

@@ -1,3 +1,6 @@
+| [Previous: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) | [Next: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) |
+| --- | ---: |
+
 # 005 - Understand HTML Elements and Nesting
 
 **Course section:** HTML foundations  
