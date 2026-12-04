@@ -1,4 +1,4 @@
-| [Previous: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) | [Next: All chapters](./) |
+| [Previous: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) | [Next: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) |
 | --- | ---: |
 
 # 032 - Label Table Data with Clear Headers
@@ -406,5 +406,5 @@ Make sure every number has a clear heading. Read each row from left to right and
 - Group columns only when the data has a clear relationship.
 - Count rows and columns carefully when a header spans multiple cells.
 
-| [Previous: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) | [Next: All chapters](./) |
+| [Previous: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) | [Next: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) |
 | --- | ---: |
