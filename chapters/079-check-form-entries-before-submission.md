@@ -1,4 +1,4 @@
-| [Previous: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) | [Next: All chapters](./) |
+| [Previous: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) | [Next: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) |
 | --- | ---: |
 
 # 079 - Check Form Entries Before Submission
@@ -390,5 +390,5 @@ Create an HTML order form with required fields and a quantity range. Then write 
 - The server must validate data before trusting or using it.
 - Use text and other clear indicators alongside color to explain errors.
 
-| [Previous: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) | [Next: All chapters](./) |
+| [Previous: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) | [Next: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) |
 | --- | ---: |
