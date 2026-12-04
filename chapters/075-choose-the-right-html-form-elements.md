@@ -1,4 +1,4 @@
-| [Previous: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) | [Next: All chapters](./) |
+| [Previous: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) | [Next: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) |
 | --- | ---: |
 
 # 075 - Choose the Right HTML Form Elements
@@ -409,5 +409,5 @@ Start with a form that has unlabeled controls, an ungrouped set of radio buttons
 - `<output>` displays a result that code must calculate or update.
 - Give buttons an explicit `type` so their actions are clear.
 
-| [Previous: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) | [Next: All chapters](./) |
+| [Previous: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) | [Next: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) |
 | --- | ---: |
