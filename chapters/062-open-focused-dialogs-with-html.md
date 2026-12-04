@@ -1,4 +1,4 @@
-| [Previous: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) | [Next: All chapters](./) |
+| [Previous: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) | [Next: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) |
 | --- | ---: |
 
 # 062 - Open Focused Dialogs with HTML
@@ -479,5 +479,5 @@ Test a modal using only the keyboard. Open it, move between its controls, close 
 - `::backdrop` styles the layer behind a modal dialog.
 - Use dialogs for focused tasks that need the reader's attention, and keep ordinary content in the page.
 
-| [Previous: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) | [Next: All chapters](./) |
+| [Previous: Build a Thoughtful Blog with Semantic HTML](061-build-a-thoughtful-blog-with-semantic-html.md) | [Next: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) |
 | --- | ---: |
