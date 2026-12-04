@@ -1,4 +1,4 @@
-| [Previous: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) | [Next: All chapters](./) |
+| [Previous: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) | [Next: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) |
 | --- | ---: |
 
 # 059 - Present Code and Computer Input Clearly
@@ -343,5 +343,5 @@ Create a small code handbook with an inline example, two multi-line examples, a 
 - Escape `<` as `&lt;` when you need to display markup as text.
 - Use CSS to style technical examples and keep long lines from widening the page.
 
-| [Previous: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) | [Next: All chapters](./) |
+| [Previous: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) | [Next: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) |
 | --- | ---: |
