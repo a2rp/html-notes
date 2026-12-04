@@ -1,4 +1,4 @@
-| [Previous: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) | [Next: All chapters](./) |
+| [Previous: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) | [Next: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) |
 | --- | ---: |
 
 # 102 - Receive Live Updates from a Server
@@ -361,5 +361,5 @@ Create a server that assigns an increasing `id` to each event. Design a reconnec
 - Use `close()` when updates are no longer needed.
 - Use a separate request for page-to-server actions.
 
-| [Previous: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) | [Next: All chapters](./) |
+| [Previous: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) | [Next: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) |
 | --- | ---: |
