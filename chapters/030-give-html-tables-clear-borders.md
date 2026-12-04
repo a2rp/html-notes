@@ -1,4 +1,4 @@
-| [Previous: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) | [Next: All chapters](./) |
+| [Previous: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) | [Next: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) |
 | --- | ---: |
 
 # 030 - Give HTML Tables Clear Borders
@@ -466,5 +466,5 @@ Keep the HTML meaningful before styling it. Then adjust border width, style, col
 - Add cell padding so text has room around it.
 - Use rounded cell borders only when their corners can be seen clearly.
 
-| [Previous: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) | [Next: All chapters](./) |
+| [Previous: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) | [Next: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) |
 | --- | ---: |
