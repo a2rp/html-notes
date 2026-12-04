@@ -1,4 +1,4 @@
-| [Previous: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) | [Next: All chapters](./) |
+| [Previous: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) | [Next: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) |
 | --- | ---: |
 
 # 100 - Save Small Preferences with Web Storage
@@ -347,5 +347,5 @@ Create a button that removes one chosen preference with `removeItem()`. Add a se
 - Keep secrets and sensitive data out of Web Storage.
 - Keep data small because Web Storage operations are synchronous.
 
-| [Previous: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) | [Next: All chapters](./) |
+| [Previous: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) | [Next: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) |
 | --- | ---: |
