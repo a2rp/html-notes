@@ -1,4 +1,4 @@
-| [Previous: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) | [Next: All chapters](./) |
+| [Previous: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) | [Next: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) |
 | --- | ---: |
 
 # 081 - Reserve a Place on a Guided Bird Walk
@@ -415,5 +415,5 @@ Inspect every control. Confirm it has a visible label, a useful `name`, a suitab
 - Browser validation helps visitors, but the server must validate submitted data too.
 - A form is not a working booking service until a server handles and confirms its request.
 
-| [Previous: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) | [Next: All chapters](./) |
+| [Previous: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) | [Next: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) |
 | --- | ---: |
