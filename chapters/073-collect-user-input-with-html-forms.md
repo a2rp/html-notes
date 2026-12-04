@@ -1,4 +1,4 @@
-| [Previous: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) | [Next: All chapters](./) |
+| [Previous: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) | [Next: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) |
 | --- | ---: |
 
 # 073 - Collect User Input with HTML Forms
@@ -353,5 +353,5 @@ Start with a form that uses placeholder text instead of labels and has controls 
 - Use GET for retrieval tasks such as searches, and POST when sending data that may change server state.
 - A form needs a server or service to process its submission. POST does not encrypt data.
 
-| [Previous: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) | [Next: All chapters](./) |
+| [Previous: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) | [Next: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) |
 | --- | ---: |
