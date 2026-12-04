@@ -1,4 +1,4 @@
-| [Previous: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) | [Next: All chapters](./) |
+| [Previous: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) | [Next: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) |
 | --- | ---: |
 
 # 069 - Describe Language and Text Direction in HTML
@@ -291,5 +291,5 @@ Create a full event page with one main document language, at least two sections 
 - Use `hreflang` to describe the language of a linked page, not the current page.
 - Use CSS for visual layout and `dir` for text direction.
 
-| [Previous: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) | [Next: All chapters](./) |
+| [Previous: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) | [Next: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) |
 | --- | ---: |
