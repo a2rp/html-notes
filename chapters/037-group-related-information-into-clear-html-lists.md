@@ -1,4 +1,4 @@
-| [Previous: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) | [Next: All chapters](./) |
+| [Previous: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) | [Next: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) |
 | --- | ---: |
 
 # 037 - Group Related Information into Clear HTML Lists
@@ -557,5 +557,5 @@ Before finishing, check that the item order matters only in the ordered list, th
 - Use `<dl>`, `<dt>`, and `<dd>` to pair terms or labels with descriptions or values.
 - Keep the list structure meaningful and its text clear without visual markers.
 
-| [Previous: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) | [Next: All chapters](./) |
+| [Previous: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) | [Next: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) |
 | --- | ---: |
