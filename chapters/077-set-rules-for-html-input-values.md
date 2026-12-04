@@ -1,4 +1,4 @@
-| [Previous: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) | [Next: All chapters](./) |
+| [Previous: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) | [Next: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) |
 | --- | ---: |
 
 # 077 - Set Rules for HTML Input Values
@@ -395,5 +395,5 @@ Create a form where someone can select several attachments and submit them to an
 - `list` connects suggestions, and `multiple` allows several values for supported input types.
 - Browser checks help visitors but do not replace server-side validation.
 
-| [Previous: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) | [Next: All chapters](./) |
+| [Previous: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) | [Next: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) |
 | --- | ---: |
