@@ -1,4 +1,4 @@
-| [Previous: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) | [Next: All chapters](./) |
+| [Previous: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) | [Next: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) |
 | --- | ---: |
 
 # 047 - Set Shared Behavior with HTML Global Attributes
@@ -316,5 +316,5 @@ Build a small page with a heading, two links, a form field, and one informationa
 - Use `tabindex` carefully and do not create a confusing keyboard order.
 - `draggable` enables pointer dragging but does not implement a full interaction.
 
-| [Previous: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) | [Next: All chapters](./) |
+| [Previous: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) | [Next: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) |
 | --- | ---: |
