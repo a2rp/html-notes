@@ -1,4 +1,4 @@
-| [Previous: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) | [Next: All chapters](./) |
+| [Previous: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) | [Next: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) |
 | --- | ---: |
 
 # 040 - Pair Terms and Details with Description Lists
@@ -421,5 +421,5 @@ Check that every value belongs to the correct term and that your page still read
 - Use a table when comparing records across rows and columns.
 - Keep term and detail relationships clear in both the HTML and the visual layout.
 
-| [Previous: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) | [Next: All chapters](./) |
+| [Previous: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) | [Next: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) |
 | --- | ---: |
