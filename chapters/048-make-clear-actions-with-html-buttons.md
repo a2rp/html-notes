@@ -1,4 +1,4 @@
-| [Previous: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) | [Next: All chapters](./) |
+| [Previous: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) | [Next: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) |
 | --- | ---: |
 
 # 048 - Make Clear Actions with HTML Buttons
@@ -275,5 +275,5 @@ Create a form with a date field and a submit button associated with it. Place th
 - Write specific button labels and keep keyboard focus visible.
 - CSS changes appearance, while the button element supplies the control's behavior and semantics.
 
-| [Previous: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) | [Next: All chapters](./) |
+| [Previous: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) | [Next: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) |
 | --- | ---: |
