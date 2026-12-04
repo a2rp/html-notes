@@ -1,4 +1,4 @@
-| [Previous: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) | [Next: All chapters](./) |
+| [Previous: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) | [Next: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) |
 | --- | ---: |
 
 # 055 - Arrange Page Content with Flexbox
@@ -523,5 +523,5 @@ Build a page with a navigation bar, a card collection, and a two-column content 
 - Keep source order meaningful when using visual alignment or the `order` property.
 - Use Grid when a layout needs precise control over rows and columns together.
 
-| [Previous: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) | [Next: All chapters](./) |
+| [Previous: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) | [Next: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) |
 | --- | ---: |
