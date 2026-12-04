@@ -1,4 +1,4 @@
-| [Previous: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) | [Next: All chapters](./) |
+| [Previous: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) | [Next: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) |
 | --- | ---: |
 
 # 094 - Skip Repeated Content with Skip Links
@@ -304,5 +304,5 @@ Review a page that has a broken skip link, an off-screen link that never appears
 - Test focus after activation and check where the next Tab press goes.
 - Skip links complement semantic landmarks and page structure.
 
-| [Previous: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) | [Next: All chapters](./) |
+| [Previous: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) | [Next: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) |
 | --- | ---: |
