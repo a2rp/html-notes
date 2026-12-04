@@ -1,4 +1,4 @@
-| [Previous: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) | [Next: All chapters](./) |
+| [Previous: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) | [Next: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) |
 | --- | ---: |
 
 # 031 - Set Comfortable Sizes for HTML Tables
@@ -477,5 +477,5 @@ Let the table grow with its data. If you use a fixed table layout, make sure the
 - Let rows grow when text needs more space.
 - Put genuinely wide tables in a horizontal scroll wrapper on narrow screens.
 
-| [Previous: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) | [Next: All chapters](./) |
+| [Previous: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) | [Next: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) |
 | --- | ---: |
