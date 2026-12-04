@@ -1,4 +1,4 @@
-| [Previous: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) | [Next: All chapters](./) |
+| [Previous: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) | [Next: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) |
 | --- | ---: |
 
 # 066 - Add Useful Symbols to HTML Text
@@ -291,5 +291,5 @@ Create a symbol page with direct Unicode characters and character references. Op
 - Use semantic HTML and CSS for organization and layout, not strings of symbols or spaces.
 - UTF-8 supports direct use of many symbols in HTML source.
 
-| [Previous: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) | [Next: All chapters](./) |
+| [Previous: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) | [Next: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) |
 | --- | ---: |
