@@ -1,4 +1,4 @@
-| [Previous: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) | [Next: All chapters](./) |
+| [Previous: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) | [Next: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) |
 | --- | ---: |
 
 # 099 - Show Helpful Content with Native Popovers
@@ -344,5 +344,5 @@ Build a page with a quick help panel and a delete confirmation. Use a popover fo
 - Use headings, real buttons, visible focus, and keyboard testing.
 - Keep important information available if a browser does not support the feature.
 
-| [Previous: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) | [Next: All chapters](./) |
+| [Previous: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) | [Next: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) |
 | --- | ---: |
