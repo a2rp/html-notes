@@ -1,4 +1,4 @@
-| [Previous: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) | [Next: All chapters](./) |
+| [Previous: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) | [Next: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) |
 | --- | ---: |
 
 # 033 - Add Space Inside and Between Table Cells
@@ -446,5 +446,5 @@ Use enough space to make each entry easy to read. If you choose separate cell bo
 - Use padding with either border model to keep text away from cell edges.
 - Choose compact or roomy spacing to fit the table's amount of information.
 
-| [Previous: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) | [Next: All chapters](./) |
+| [Previous: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) | [Next: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) |
 | --- | ---: |
