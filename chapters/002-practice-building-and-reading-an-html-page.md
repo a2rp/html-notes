@@ -313,5 +313,5 @@ Try to answer without looking at the solutions:
 - Void elements do not have closing tags.
 - HTML describes structure, CSS controls appearance, and JavaScript adds behavior.
 
-<p align="left"><a href="001-html-gives-content-its-structure.md">Previous: HTML Gives Content Its Structure</a></p>
-<p align="right"><a href="./">All chapters</a></p>
+| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [All chapters](./) |
+| --- | ---: |

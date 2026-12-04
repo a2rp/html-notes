@@ -415,5 +415,5 @@ Read this fragment and answer the questions below it:
 - Void elements such as `img`, `br`, and `meta` do not have closing tags.
 - A browser reads HTML to build and display the page structure.
 
-<p align="left"><a href="./">All chapters</a></p>
-<p align="right"><a href="002-practice-building-and-reading-an-html-page.md">Next: Practice Building and Reading an HTML Page</a></p>
+| [All chapters](./) | [Next: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) |
+| --- | ---: |
