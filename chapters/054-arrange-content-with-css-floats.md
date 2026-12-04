@@ -1,4 +1,4 @@
-| [Previous: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) | [Next: All chapters](./) |
+| [Previous: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) | [Next: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) |
 | --- | ---: |
 
 # 054 - Arrange Content with CSS Floats
@@ -385,5 +385,5 @@ Build a page with one story image, a set of three content cards, and a sidebar. 
 - Keep flexible widths and stack columns on small screens to avoid horizontal overflow.
 - Choose HTML order for a sensible reading sequence, even when CSS changes the visual arrangement.
 
-| [Previous: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) | [Next: All chapters](./) |
+| [Previous: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) | [Next: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) |
 | --- | ---: |
