@@ -1,4 +1,4 @@
-| [Previous: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) | [Next: All chapters](./) |
+| [Previous: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) | [Next: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) |
 | --- | ---: |
 
 # 086 - Write Captions That Follow a Video
@@ -289,5 +289,5 @@ Prepare a checklist for reviewing a full video caption file. Include timing, rea
 - Review automatically generated captions, and provide transcripts or visual descriptions when useful.
 - Styling is optional. Test captions with the browser's playback controls and different screen sizes.
 
-| [Previous: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) | [Next: All chapters](./) |
+| [Previous: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) | [Next: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) |
 | --- | ---: |
