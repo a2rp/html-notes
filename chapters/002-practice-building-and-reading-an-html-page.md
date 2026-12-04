@@ -1,4 +1,4 @@
-| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
+| | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
 | --- | ---: |
 
 # 002 - Practice Building and Reading an HTML Page
@@ -316,5 +316,5 @@ Try to answer without looking at the solutions:
 - Void elements do not have closing tags.
 - HTML describes structure, CSS controls appearance, and JavaScript adds behavior.
 
-| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
+| | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
 | --- | ---: |
