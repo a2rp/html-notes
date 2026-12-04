@@ -9,6 +9,8 @@ The chapters are written for independent study. Follow them in order, try the ex
 Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gives-content-its-structure.md). Each chapter includes its main idea and prerequisites, then explains a focused topic with examples. Many chapters also include exercises and coding challenges to help you apply what you learned.
 
 ## Chapters
+### Section 1 - Start with HTML foundations and readable content
+
 - [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gives-content-its-structure.md)
 - [Chapter 002 - Practice Building and Reading an HTML Page](chapters/002-practice-building-and-reading-an-html-page.md)
 - [Chapter 003 - Write and Preview Your First HTML File](chapters/003-write-and-preview-your-first-html-file.md)
@@ -22,12 +24,18 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 011 - Give Words Meaning with HTML Text Formatting](chapters/011-give-words-meaning-with-html-text-formatting.md)
 - [Chapter 012 - Use HTML Elements for Quotes, Credits, and Contact Details](chapters/012-mark-quotes-credits-and-contact-details.md)
 - [Chapter 013 - Leave Clear Notes in HTML with Comments](chapters/013-leave-clear-notes-in-html-with-comments.md)
+
+### Section 2 - Add color and visual style
+
 - [Chapter 014 - Choose Colors for Text, Backgrounds, and Borders](chapters/014-choose-colors-for-text-backgrounds-and-borders.md)
 - [Chapter 015 - Mix Red, Green, and Blue into CSS Colors](chapters/015-mix-red-green-and-blue-into-css-colors.md)
 - [Chapter 016 - Read and Build Hexadecimal Colors](chapters/016-read-and-build-hexadecimal-colors.md)
 - [Chapter 017 - Build Color Families with HSL Values](chapters/017-build-color-families-with-hsl-values.md)
 - [Chapter 018 - Connect HTML Pages to CSS Stylesheets](chapters/018-connect-html-pages-to-css-stylesheets.md)
 - [Chapter 019 - Build a Home for Original Words](chapters/019-build-a-home-for-original-words.md)
+
+### Section 3 - Connect pages and use images
+
 - [Chapter 020 - Connect Pages with Clear HTML Links](chapters/020-connect-pages-with-clear-html-links.md)
 - [Chapter 021 - Give Links Clear Colors for Every State](chapters/021-give-links-clear-colors-for-every-state.md)
 - [Chapter 022 - Jump to the Right Place with Page Bookmarks](chapters/022-jump-to-the-right-place-with-page-bookmarks.md)
@@ -37,6 +45,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 026 - Choose Images for Different Screens](chapters/026-choose-images-for-different-screens.md)
 - [Chapter 027 - Give Your Site a Recognizable Tab Icon](chapters/027-add-a-favicon-to-your-page.md)
 - [Chapter 028 - Write Clear Titles for Web Pages](chapters/028-write-clear-titles-for-web-pages.md)
+
+### Section 4 - Organize information with tables and lists
+
 - [Chapter 029 - Organize Information in HTML Tables](chapters/029-organize-information-in-html-tables.md)
 - [Chapter 030 - Give HTML Tables Clear Borders](chapters/030-give-html-tables-clear-borders.md)
 - [Chapter 031 - Set Comfortable Sizes for HTML Tables](chapters/031-set-comfortable-sizes-for-html-tables.md)
@@ -49,6 +60,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 038 - Present Collections with Clear Unordered Lists](chapters/038-present-collections-with-clear-unordered-lists.md)
 - [Chapter 039 - Number Steps with Meaningful Ordered Lists](chapters/039-number-steps-with-meaningful-ordered-lists.md)
 - [Chapter 040 - Pair Terms and Details with Description Lists](chapters/040-pair-terms-and-details-with-description-lists.md)
+
+### Section 5 - Structure content and build complete pages
+
 - [Chapter 041 - Build a Coastal Cafe Page for Tamarind and Tide](chapters/041-build-tamarind-and-tide-cafe-page.md)
 - [Chapter 042 - Create a Personal Hobby Journal](chapters/042-create-a-personal-hobby-journal.md)
 - [Chapter 043 - Group Related Content with HTML Div Containers](chapters/043-group-related-content-with-html-div-containers.md)
@@ -60,6 +74,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 049 - Show Another Page with HTML Iframes](chapters/049-show-another-page-with-html-iframes.md)
 - [Chapter 050 - Add Useful Interactions with HTML Scripts](chapters/050-add-useful-interactions-with-html-scripts.md)
 - [Chapter 051 - Point to the Right Files with HTML Paths](chapters/051-point-to-the-right-files-with-html-paths.md)
+
+### Section 6 - Prepare documents and create responsive layouts
+
 - [Chapter 052 - Prepare a Clear Document with HTML Head Elements](chapters/052-prepare-a-clear-document-with-html-head-elements.md)
 - [Chapter 053 - Organize a Page with Semantic HTML Layouts](chapters/053-organize-a-page-with-semantic-html-layouts.md)
 - [Chapter 054 - Arrange Content with CSS Floats](chapters/054-arrange-content-with-css-floats.md)
@@ -67,6 +84,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 056 - Build Page Grids with CSS Grid](chapters/056-build-page-grids-with-css-grid.md)
 - [Chapter 057 - Let Pages Adapt to Every Screen](chapters/057-let-pages-adapt-to-every-screen.md)
 - [Chapter 058 - Build the Afterlight Observatory Homepage](chapters/058-build-the-afterlight-observatory-homepage.md)
+
+### Section 7 - Use semantic HTML and describe pages clearly
+
 - [Chapter 059 - Present Code and Computer Input Clearly](chapters/059-present-code-and-computer-input-clearly.md)
 - [Chapter 060 - Give Page Content Clear Meaning with Semantic HTML](chapters/060-give-page-content-clear-meaning-with-semantic-html.md)
 - [Chapter 061 - Build a Thoughtful Blog with Semantic HTML](chapters/061-build-a-thoughtful-blog-with-semantic-html.md)
@@ -81,6 +101,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 070 - Encode Data Safely in URLs](chapters/070-encode-data-safely-in-urls.md)
 - [Chapter 071 - Help HTML Pages Load Efficiently](chapters/071-help-html-pages-load-efficiently.md)
 - [Chapter 072 - Describe Pages with Search and Sharing Metadata](chapters/072-describe-pages-with-search-and-sharing-metadata.md)
+
+### Section 8 - Create and improve HTML forms
+
 - [Chapter 073 - Collect User Input with HTML Forms](chapters/073-collect-user-input-with-html-forms.md)
 - [Chapter 074 - Configure Form Submissions with HTML Attributes](chapters/074-configure-form-submissions-with-html-attributes.md)
 - [Chapter 075 - Choose the Right HTML Form Elements](chapters/075-choose-the-right-html-form-elements.md)
@@ -90,6 +113,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 079 - Check Form Entries Before Submission](chapters/079-check-form-entries-before-submission.md)
 - [Chapter 080 - Show Task Progress and Measurements](chapters/080-show-task-progress-and-measurements.md)
 - [Chapter 081 - Reserve a Place on a Guided Bird Walk](chapters/081-reserve-a-place-on-a-guided-bird-walk.md)
+
+### Section 9 - Draw graphics and present media
+
 - [Chapter 082 - Draw Pictures with HTML Canvas](chapters/082-draw-pictures-with-html-canvas.md)
 - [Chapter 083 - Create Scalable Graphics with SVG](chapters/083-create-scalable-graphics-with-svg.md)
 - [Chapter 084 - Add Audio and Video to a Web Page](chapters/084-add-audio-and-video-to-a-web-page.md)
@@ -98,12 +124,18 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 087 - Build a Field Recording Listening Room](chapters/087-build-a-field-recording-listening-room.md)
 - [Chapter 088 - Build a Small-Screen Video Showcase](chapters/088-build-a-small-screen-video-showcase.md)
 - [Chapter 089 - Build the Afterdark Observatory Media Guide](chapters/089-build-the-afterdark-observatory-media-guide.md)
+
+### Section 10 - Make pages accessible
+
 - [Chapter 090 - Make HTML Pages Easier for Everyone to Use](chapters/090-make-html-pages-easier-for-everyone-to-use.md)
 - [Chapter 091 - Add Helpful ARIA to HTML Interfaces](chapters/091-add-helpful-aria-to-html-interfaces.md)
 - [Chapter 092 - Make Every Control Reachable by Keyboard](chapters/092-make-every-control-reachable-by-keyboard.md)
 - [Chapter 093 - Organize Pages with Meaningful Landmarks](chapters/093-organize-pages-with-meaningful-landmarks.md)
 - [Chapter 094 - Skip Repeated Content with Skip Links](chapters/094-skip-repeated-content-with-skip-links.md)
 - [Chapter 095 - Check Color Contrast for Readable Content](chapters/095-check-color-contrast-for-readable-content.md)
+
+### Section 11 - Explore browser APIs
+
 - [Chapter 096 - Use Browser APIs to Add Web Features](chapters/096-use-browser-apis-to-add-web-features.md)
 - [Chapter 097 - Request a Location with Care](chapters/097-request-a-location-with-care.md)
 - [Chapter 098 - Move Items with HTML Drag and Drop](chapters/098-move-items-with-html-drag-and-drop.md)
@@ -111,6 +143,9 @@ Begin with [Chapter 001 - HTML Gives Content Its Structure](chapters/001-html-gi
 - [Chapter 100 - Save Small Preferences with Web Storage](chapters/100-save-small-preferences-with-web-storage.md)
 - [Chapter 101 - Run Heavy Tasks with Web Workers](chapters/101-run-heavy-tasks-with-web-workers.md)
 - [Chapter 102 - Receive Live Updates from a Server](chapters/102-receive-live-updates-from-a-server.md)
+
+### Section 12 - Study advanced HTML topics
+
 - [Chapter 103 - Explore and Update the DOM Tree](chapters/103-explore-and-update-the-dom-tree.md)
 - [Chapter 104 - Build Reusable HTML Components](chapters/104-build-reusable-html-components.md)
 - [Chapter 105 - Protect Pages with Practical HTML Security](chapters/105-protect-pages-with-practical-html-security.md)
