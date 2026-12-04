@@ -1,4 +1,4 @@
-| [Previous: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) | [Next: All chapters](./) |
+| [Previous: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) | [Next: Group Related Information into Clear HTML Lists](037-group-related-information-into-clear-html-lists.md) |
 | --- | ---: |
 
 # 036 - Organize Table Columns with colgroup and col
@@ -536,5 +536,5 @@ Check that the column definitions line up with all four table columns. Try a lon
 - Apply padding, text alignment, borders, and font styles to the `<th>` and `<td>` cells.
 - Keep labels and values clear without color or other visual styling.
 
-| [Previous: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) | [Next: All chapters](./) |
+| [Previous: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) | [Next: Group Related Information into Clear HTML Lists](037-group-related-information-into-clear-html-lists.md) |
 | --- | ---: |
