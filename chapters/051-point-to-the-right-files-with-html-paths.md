@@ -1,4 +1,4 @@
-| [Previous: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) | [Next: All chapters](./) |
+| [Previous: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) | [Next: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) |
 | --- | ---: |
 
 # 051 - Point to the Right Files with HTML Paths
@@ -375,5 +375,5 @@ Create a stylesheet in a nested `styles/` folder and place an image in a sibling
 - Paths in CSS `url()` values start from the CSS file.
 - Organizing files clearly makes paths easier to follow and repair.
 
-| [Previous: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) | [Next: All chapters](./) |
+| [Previous: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) | [Next: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) |
 | --- | ---: |
