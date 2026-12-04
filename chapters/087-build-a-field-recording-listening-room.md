@@ -1,4 +1,4 @@
-| [Previous: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) | [Next: All chapters](./) |
+| [Previous: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) | [Next: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) |
 | --- | ---: |
 
 # 087 - Build a Field Recording Listening Room
@@ -328,5 +328,5 @@ Design a folder and page for five recordings. Give each recording a meaningful f
 - Fallback content is not a transcript. Put transcripts and sound descriptions in the page.
 - Use descriptive labels, working relative paths, and test the published media files.
 
-| [Previous: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) | [Next: All chapters](./) |
+| [Previous: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) | [Next: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) |
 | --- | ---: |
