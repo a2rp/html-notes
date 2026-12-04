@@ -1,4 +1,4 @@
-| [Previous: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) | [Next: All chapters](./) |
+| [Previous: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) | [Next: Build Reusable HTML Components](104-build-reusable-html-components.md) |
 | --- | ---: |
 
 # 103 - Explore and Update the DOM Tree
@@ -546,5 +546,5 @@ Create a nested page section with a heading, paragraph, list, and comment. Use t
 - Use `textContent` for text and avoid inserting untrusted values with `innerHTML`.
 - Use `cloneNode()` for copies and update copied IDs when needed.
 
-| [Previous: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) | [Next: All chapters](./) |
+| [Previous: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) | [Next: Build Reusable HTML Components](104-build-reusable-html-components.md) |
 | --- | ---: |
