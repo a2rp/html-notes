@@ -407,5 +407,5 @@ Open the page in a browser and confirm which content appears. Then inspect the s
 - Use HTML, CSS, or JavaScript comment syntax in the matching source file.
 - Remove temporary comments and hidden markup when they are no longer useful.
 
-| [Previous: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) | [Next: All chapters](./) |
+| [Previous: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) | [Next: Choose Colors for Text, Backgrounds, and Borders](014-choose-colors-for-text-backgrounds-and-borders.md) |
 | --- | ---: |
