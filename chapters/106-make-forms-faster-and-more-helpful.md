@@ -1,4 +1,4 @@
-| [Previous: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) | [Next: All chapters](./) |
+| [Previous: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) | [Next: Write HTML with XML Rules](107-write-html-with-xml-rules.md) |
 | --- | ---: |
 
 # 106 - Make Forms Faster and More Helpful
@@ -438,5 +438,5 @@ Create a form with several checkboxes that share one name. Read all chosen value
 - Form controls need `name` values to be included as named entries.
 - Use JavaScript to enhance a form without removing its useful HTML behavior.
 
-| [Previous: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) | [Next: All chapters](./) |
+| [Previous: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) | [Next: Write HTML with XML Rules](107-write-html-with-xml-rules.md) |
 | --- | ---: |
