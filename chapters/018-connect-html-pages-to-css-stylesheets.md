@@ -466,5 +466,5 @@ Suggested page topics include a plant observation, a weather log, a bird list, a
 - Common properties include `color`, `background-color`, `font-family`, `font-size`, `border`, `padding`, and `margin`.
 - Some properties inherit from parent elements. The cascade determines which matching rule supplies a value.
 
-| [Previous: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) | [Next: All chapters](./) |
+| [Previous: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) | [Next: Build a Home for Original Words](019-build-a-home-for-original-words.md) |
 | --- | ---: |
