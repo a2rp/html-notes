@@ -1,4 +1,4 @@
-| [Previous: Build a Home for Original Words](019-build-a-home-for-original-words.md) | [Next: All chapters](./) |
+| [Previous: Build a Home for Original Words](019-build-a-home-for-original-words.md) | [Next: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) |
 | --- | ---: |
 
 # 020 - Connect Pages with Clear HTML Links
@@ -516,5 +516,5 @@ Test every path by opening the pages from your project folder. Check every secti
 - Use a real link for navigation and a button for an action on the current page.
 - Keep links identifiable, keyboard accessible, and connected to existing destinations.
 
-| [Previous: Build a Home for Original Words](019-build-a-home-for-original-words.md) | [Next: All chapters](./) |
+| [Previous: Build a Home for Original Words](019-build-a-home-for-original-words.md) | [Next: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) |
 | --- | ---: |
