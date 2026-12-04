@@ -1,4 +1,4 @@
-| [Previous: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) | [Next: All chapters](./) |
+| [Previous: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) | [Next: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) |
 | --- | ---: |
 
 # 034 - Span Related Table Cells with Care
@@ -371,5 +371,5 @@ Draw the table grid before writing the final rows. For every row, count occupied
 - Use spans only when the data shares a clear relationship.
 - Keep simple tables simple when merging cells would make them harder to read.
 
-| [Previous: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) | [Next: All chapters](./) |
+| [Previous: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) | [Next: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) |
 | --- | ---: |
