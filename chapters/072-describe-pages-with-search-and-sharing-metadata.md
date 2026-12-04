@@ -1,4 +1,4 @@
-| [Previous: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) | [Next: All chapters](./) |
+| [Previous: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) | [Next: Collect User Input with HTML Forms](073-collect-user-input-with-html-forms.md) |
 | --- | ---: |
 
 # 072 - Describe Pages with Search and Sharing Metadata
@@ -310,5 +310,5 @@ Build a complete HTML page head for a local event. Include charset, viewport, a 
 - Use Open Graph properties to describe social previews, with real public image and page URLs.
 - Helpful content and clear HTML structure matter beyond meta tags.
 
-| [Previous: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) | [Next: All chapters](./) |
+| [Previous: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) | [Next: Collect User Input with HTML Forms](073-collect-user-input-with-html-forms.md) |
 | --- | ---: |
