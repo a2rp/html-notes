@@ -1,4 +1,4 @@
-| [Previous: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) | [Next: All chapters](./) |
+| [Previous: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) | [Next: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) |
 | --- | ---: |
 
 # 043 - Group Related Content with HTML Div Containers
@@ -328,5 +328,5 @@ Review a page you made earlier. Remove any `<div>` that has no grouping or styli
 - Flexbox arranges children along a row or column, while Grid arranges them in rows and columns.
 - Prefer a semantic HTML element when it clearly describes the content.
 
-| [Previous: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) | [Next: All chapters](./) |
+| [Previous: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) | [Next: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) |
 | --- | ---: |
