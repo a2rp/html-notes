@@ -1,4 +1,4 @@
-| [Previous: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) | [Next: All chapters](./) |
+| [Previous: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) | [Next: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) |
 | --- | ---: |
 
 # 042 - Create a Personal Hobby Journal
@@ -538,5 +538,5 @@ Copy the full example into `index.html`. Then edit the title, hobby details, rou
 - The layout adapts to a narrow screen and links are keyboard accessible.
 - The page opens without an external image, script, package, or service.
 
-| [Previous: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) | [Next: All chapters](./) |
+| [Previous: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) | [Next: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) |
 | --- | ---: |
