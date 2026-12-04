@@ -1,4 +1,4 @@
-| [Previous: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) | [Next: All chapters](./) |
+| [Previous: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) | [Next: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) |
 | --- | ---: |
 
 # 067 - Add Emoji to HTML Pages
@@ -354,5 +354,5 @@ Create a page that shows a skin-tone sequence, a flag, and a joined family seque
 - Hide an emoji from assistive technology only when nearby text already communicates its meaning.
 - Use CSS to size text emoji and use image assets when consistent artwork is required.
 
-| [Previous: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) | [Next: All chapters](./) |
+| [Previous: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) | [Next: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) |
 | --- | ---: |
