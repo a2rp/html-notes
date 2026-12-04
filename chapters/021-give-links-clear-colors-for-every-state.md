@@ -1,4 +1,4 @@
-| [Previous: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) | [Next: All chapters](./) |
+| [Previous: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) | [Next: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) |
 | --- | ---: |
 
 # 021 - Give Links Clear Colors for Every State
@@ -464,5 +464,5 @@ Use your own palette and write link labels that name the destination. Check the 
 - Keep links readable, visibly distinct from ordinary text, and easy to use with a keyboard.
 - An anchor styled like a button is still a link. Use a button for an action on the current page.
 
-| [Previous: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) | [Next: All chapters](./) |
+| [Previous: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) | [Next: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) |
 | --- | ---: |
