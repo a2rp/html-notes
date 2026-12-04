@@ -1,4 +1,4 @@
-| [Previous: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) | [Next: All chapters](./) |
+| [Previous: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) | [Next: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) |
 | --- | ---: |
 
 # 085 - Build a Guided Trail Video Page
@@ -311,5 +311,5 @@ Plan a project folder containing an HTML page, two video source files, a poster,
 - Provide a transcript or audio description when visual information matters.
 - Keep video proportions when resizing and check local media paths after deployment.
 
-| [Previous: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) | [Next: All chapters](./) |
+| [Previous: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) | [Next: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) |
 | --- | ---: |
