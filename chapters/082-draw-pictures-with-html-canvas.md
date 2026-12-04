@@ -1,4 +1,4 @@
-| [Previous: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) | [Next: All chapters](./) |
+| [Previous: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) | [Next: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) |
 | --- | ---: |
 
 # 082 - Draw Pictures with HTML Canvas
@@ -366,5 +366,5 @@ Create a canvas and a keyboard-operable button that clears it. Add a second butt
 - Keep headings, important text, and data in HTML, with fallback or equivalent text for visual content.
 - Provide keyboard-operable HTML controls for interactive canvas features.
 
-| [Previous: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) | [Next: All chapters](./) |
+| [Previous: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) | [Next: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) |
 | --- | ---: |
