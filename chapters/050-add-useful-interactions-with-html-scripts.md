@@ -1,4 +1,4 @@
-| [Previous: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) | [Next: All chapters](./) |
+| [Previous: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) | [Next: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) |
 | --- | ---: |
 
 # 050 - Add Useful Interactions with HTML Scripts
@@ -349,5 +349,5 @@ Create a notice area that begins with helpful static text. Add a button that cha
 - Use `textContent` for text and only load scripts that you trust.
 - Check file paths, selectors, timing, and the browser console when debugging.
 
-| [Previous: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) | [Next: All chapters](./) |
+| [Previous: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) | [Next: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) |
 | --- | ---: |
