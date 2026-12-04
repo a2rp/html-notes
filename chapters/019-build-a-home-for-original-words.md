@@ -1,4 +1,4 @@
-| [Previous: Connect HTML Pages to CSS Stylesheets](018-connect-html-pages-to-css-stylesheets.md) | [Next: All chapters](./) |
+| [Previous: Connect HTML Pages to CSS Stylesheets](018-connect-html-pages-to-css-stylesheets.md) | [Next: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) |
 | --- | ---: |
 
 # 019 - Build a Home for Original Words
