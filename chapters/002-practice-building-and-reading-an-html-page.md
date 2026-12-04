@@ -1,13 +1,11 @@
-| | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
-| --- | ---: |
+| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
+| --- | --- |
 
 # 002 - Practice Building and Reading an HTML Page
 
 **Course section:** HTML foundations  
 **Prerequisites:** Chapter 001 - HTML Gives Content Its Structure  
 **Core idea:** You understand HTML better when you can read a document, predict what a browser will show, and repair simple markup.
-
-<p align="left"><a href="001-html-gives-content-its-structure.md">Previous: HTML Gives Content Its Structure</a></p>
 
 ## What you will practice
 
@@ -316,5 +314,5 @@ Try to answer without looking at the solutions:
 - Void elements do not have closing tags.
 - HTML describes structure, CSS controls appearance, and JavaScript adds behavior.
 
-| | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
-| --- | ---: |
+| [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
+| --- | --- |
