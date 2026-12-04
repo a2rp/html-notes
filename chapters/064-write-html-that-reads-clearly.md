@@ -1,4 +1,4 @@
-| [Previous: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) | [Next: All chapters](./) |
+| [Previous: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) | [Next: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) |
 | --- | ---: |
 
 # 064 - Write HTML That Reads Clearly
@@ -408,5 +408,5 @@ Build a one-page field guide using semantic elements. Apply lowercase names, quo
 - Include a helpful title, language, character encoding, and viewport.
 - Use comments and file names that help people maintain the project.
 
-| [Previous: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) | [Next: All chapters](./) |
+| [Previous: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) | [Next: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) |
 | --- | ---: |
