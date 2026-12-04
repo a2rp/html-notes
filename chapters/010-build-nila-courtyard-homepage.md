@@ -1125,5 +1125,5 @@ Keep one `h1`, write descriptive link text, keep the mobile layout, and make cle
 - There is no JavaScript or package setup for this static project.
 - The cafe and contact details are identified as fictional examples.
 
-| [Previous: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) | [Next: All chapters](./) |
+| [Previous: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) | [Next: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) |
 | --- | ---: |
