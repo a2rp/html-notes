@@ -1,4 +1,4 @@
-| [Previous: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) | [Next: All chapters](./) |
+| [Previous: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) | [Next: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) |
 | --- | ---: |
 
 # 071 - Help HTML Pages Load Efficiently
@@ -342,5 +342,5 @@ Choose a page you have built and inspect its resource list. Identify the largest
 - Avoid unnecessary stylesheets, scripts, images, fonts, and third-party embeds.
 - Measure the page and address the resource or task that causes the delay.
 
-| [Previous: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) | [Next: All chapters](./) |
+| [Previous: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) | [Next: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) |
 | --- | ---: |
