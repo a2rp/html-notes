@@ -1,4 +1,4 @@
-| [Previous: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) | [Next: All chapters](./) |
+| [Previous: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) | [Next: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) |
 | --- | ---: |
 
 # 039 - Number Steps with Meaningful Ordered Lists
@@ -500,5 +500,5 @@ Make sure the setup order is meaningful, the equipment can be gathered in any or
 - Nest a list inside the ordered-list item it explains.
 - Use CSS for visual-only marker changes and keep the sequence clear.
 
-| [Previous: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) | [Next: All chapters](./) |
+| [Previous: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) | [Next: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) |
 | --- | ---: |
