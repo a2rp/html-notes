@@ -1,4 +1,4 @@
-| [Previous: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) | [Next: All chapters](./) |
+| [Previous: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) | [Next: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) |
 | --- | ---: |
 
 # 104 - Build Reusable HTML Components
@@ -482,5 +482,5 @@ Create a template for a small trail card. Define a custom element that clones th
 - Use semantic HTML and accessible controls inside custom components.
 - Add only the features a component needs.
 
-| [Previous: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) | [Next: All chapters](./) |
+| [Previous: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) | [Next: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) |
 | --- | ---: |
