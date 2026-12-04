@@ -1,4 +1,4 @@
-| [Previous: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) | [Next: All chapters](./) |
+| [Previous: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) | [Next: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) |
 | --- | ---: |
 
 # 089 - Build the Afterdark Observatory Media Guide
@@ -398,5 +398,5 @@ Assemble the full page with one local video, one local audio recording, and one 
 - Provide captions, transcripts, sound descriptions, or summaries where they help visitors understand the media.
 - Test all local files, captions, embeds, and narrow-screen layouts after publishing.
 
-| [Previous: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) | [Next: All chapters](./) |
+| [Previous: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) | [Next: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) |
 | --- | ---: |
