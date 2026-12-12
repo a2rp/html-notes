@@ -440,3 +440,7 @@ Create a form with several checkboxes that share one name. Read all chosen value
 
 | [Previous: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) | [Next: Write HTML with XML Rules](107-write-html-with-xml-rules.md) |
 | --- | ---: |
+
+## References
+
+- [HTML form validation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation)

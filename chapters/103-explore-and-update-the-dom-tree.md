@@ -548,3 +548,7 @@ Create a nested page section with a heading, paragraph, list, and comment. Use t
 
 | [Previous: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) | [Next: Build Reusable HTML Components](104-build-reusable-html-components.md) |
 | --- | ---: |
+
+## References
+
+- [Document Object Model](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)

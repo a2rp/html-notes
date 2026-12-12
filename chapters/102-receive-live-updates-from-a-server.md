@@ -363,3 +363,7 @@ Create a server that assigns an increasing `id` to each event. Design a reconnec
 
 | [Previous: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) | [Next: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) |
 | --- | ---: |
+
+## References
+
+- [Server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)

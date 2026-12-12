@@ -351,3 +351,7 @@ Send a long text string to a worker. Return the character count, word count, and
 
 | [Previous: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) | [Next: Receive Live Updates from a Server](102-receive-live-updates-from-a-server.md) |
 | --- | ---: |
+
+## References
+
+- [Web Workers API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)

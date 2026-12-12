@@ -484,3 +484,7 @@ Create a template for a small trail card. Define a custom element that clones th
 
 | [Previous: Explore and Update the DOM Tree](103-explore-and-update-the-dom-tree.md) | [Next: Protect Pages with Practical HTML Security](105-protect-pages-with-practical-html-security.md) |
 | --- | ---: |
+
+## References
+
+- [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)

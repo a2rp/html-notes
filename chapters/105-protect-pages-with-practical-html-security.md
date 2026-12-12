@@ -306,3 +306,7 @@ Create a page that loads its script from a same-origin file and uses a restricti
 
 | [Previous: Build Reusable HTML Components](104-build-reusable-html-components.md) | [Next: Make Forms Faster and More Helpful](106-make-forms-faster-and-more-helpful.md) |
 | --- | ---: |
+
+## References
+
+- [OWASP HTML5 Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html)

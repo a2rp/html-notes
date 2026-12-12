@@ -223,3 +223,7 @@ Prepare one well-formed XML-style document and one intentionally malformed versi
 
 | [Previous: Make Forms Faster and More Helpful](106-make-forms-faster-and-more-helpful.md) | [Next: All chapters](./) |
 | --- | ---: |
+
+## References
+
+- [XHTML](https://developer.mozilla.org/en-US/docs/Glossary/XHTML)
