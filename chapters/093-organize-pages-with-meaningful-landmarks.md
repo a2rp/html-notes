@@ -384,3 +384,7 @@ Review one of your pages. Identify any missing, repeated, unlabeled, or unnecess
 
 | [Previous: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) | [Next: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) |
 | --- | ---: |
+
+## References
+
+- [ARIA landmark roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/landmark_role)

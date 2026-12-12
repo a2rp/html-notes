@@ -342,3 +342,7 @@ Create a short HTML page that explains one browser API and one third-party API y
 
 | [Previous: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) | [Next: Request a Location with Care](097-request-a-location-with-care.md) |
 | --- | ---: |
+
+## References
+
+- [Web APIs](https://developer.mozilla.org/en-US/docs/Web/API)

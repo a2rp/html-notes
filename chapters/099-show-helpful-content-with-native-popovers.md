@@ -346,3 +346,7 @@ Build a page with a quick help panel and a delete confirmation. Use a popover fo
 
 | [Previous: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) | [Next: Save Small Preferences with Web Storage](100-save-small-preferences-with-web-storage.md) |
 | --- | ---: |
+
+## References
+
+- [popover global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/popover)

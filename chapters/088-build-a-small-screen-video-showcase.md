@@ -359,3 +359,7 @@ Create a complete page with two embedded videos. Give each iframe a unique, desc
 
 | [Previous: Build a Field Recording Listening Room](087-build-a-field-recording-listening-room.md) | [Next: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) |
 | --- | ---: |
+
+## References
+
+- [Responsive images and media](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio)

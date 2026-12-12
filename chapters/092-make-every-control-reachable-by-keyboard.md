@@ -336,3 +336,7 @@ Build a modal visit-information dialog with an opener and a close button. Open i
 
 | [Previous: Add Helpful ARIA to HTML Interfaces](091-add-helpful-aria-to-html-interfaces.md) | [Next: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) |
 | --- | ---: |
+
+## References
+
+- [Keyboard accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Keyboard)

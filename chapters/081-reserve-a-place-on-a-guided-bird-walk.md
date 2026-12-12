@@ -417,3 +417,7 @@ Inspect every control. Confirm it has a visible label, a useful `name`, a suitab
 
 | [Previous: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) | [Next: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) |
 | --- | ---: |
+
+## References
+
+- [HTML forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)

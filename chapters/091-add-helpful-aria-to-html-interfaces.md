@@ -375,3 +375,7 @@ Inspect a sample page containing a mismatched `aria-expanded` value, a missing d
 
 | [Previous: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) | [Next: Make Every Control Reachable by Keyboard](092-make-every-control-reachable-by-keyboard.md) |
 | --- | ---: |
+
+## References
+
+- [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA)

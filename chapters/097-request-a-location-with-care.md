@@ -379,3 +379,7 @@ Use `watchPosition()` to display updates only after the visitor presses Start. A
 
 | [Previous: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) | [Next: Move Items with HTML Drag and Drop](098-move-items-with-html-drag-and-drop.md) |
 | --- | ---: |
+
+## References
+
+- [Geolocation API](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API)

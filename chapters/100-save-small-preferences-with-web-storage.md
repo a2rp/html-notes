@@ -349,3 +349,7 @@ Create a button that removes one chosen preference with `removeItem()`. Add a se
 
 | [Previous: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) | [Next: Run Heavy Tasks with Web Workers](101-run-heavy-tasks-with-web-workers.md) |
 | --- | ---: |
+
+## References
+
+- [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)

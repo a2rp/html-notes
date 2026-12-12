@@ -397,3 +397,7 @@ Create a form where someone can select several attachments and submit them to an
 
 | [Previous: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) | [Next: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) |
 | --- | ---: |
+
+## References
+
+- [Constraint validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation)

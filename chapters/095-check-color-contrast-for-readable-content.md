@@ -377,3 +377,7 @@ Build a dashboard card with a title, chart legend, status badge, button, and hel
 
 | [Previous: Skip Repeated Content with Skip Links](094-skip-repeated-content-with-skip-links.md) | [Next: Use Browser APIs to Add Web Features](096-use-browser-apis-to-add-web-features.md) |
 | --- | ---: |
+
+## References
+
+- [Color contrast](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Perceivable/Color_contrast)

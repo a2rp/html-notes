@@ -359,3 +359,7 @@ Create a simple field guide icon using a 100 by 100 viewBox. Display it at two d
 
 | [Previous: Draw Pictures with HTML Canvas](082-draw-pictures-with-html-canvas.md) | [Next: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) |
 | --- | ---: |
+
+## References
+
+- [SVG tutorial](https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial)

@@ -392,3 +392,7 @@ Create an HTML order form with required fields and a quantity range. Then write 
 
 | [Previous: Control Form Actions with Input Attributes](078-control-form-actions-with-input-attributes.md) | [Next: Show Task Progress and Measurements](080-show-task-progress-and-measurements.md) |
 | --- | ---: |
+
+## References
+
+- [Constraint validation](https://developer.mozilla.org/en-US/docs/Web/HTML/Constraint_validation)

@@ -402,3 +402,7 @@ Accept plain text from a drag operation. Trim it, set a reasonable length limit,
 
 | [Previous: Request a Location with Care](097-request-a-location-with-care.md) | [Next: Show Helpful Content with Native Popovers](099-show-helpful-content-with-native-popovers.md) |
 | --- | ---: |
+
+## References
+
+- [HTML Drag and Drop API](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)

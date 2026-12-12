@@ -280,3 +280,7 @@ Write a form with `action`, `method`, `target`, and `enctype`. Add submit inputs
 
 | [Previous: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) | [Next: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) |
 | --- | ---: |
+
+## References
+
+- [Form input attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)

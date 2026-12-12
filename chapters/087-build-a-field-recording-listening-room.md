@@ -330,3 +330,7 @@ Design a folder and page for five recordings. Give each recording a meaningful f
 
 | [Previous: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) | [Next: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) |
 | --- | ---: |
+
+## References
+
+- [Audio element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)

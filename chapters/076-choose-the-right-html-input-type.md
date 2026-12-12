@@ -460,3 +460,7 @@ Review a sample account form that uses a number input for a phone, a text input 
 
 | [Previous: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) | [Next: Set Rules for HTML Input Values](077-set-rules-for-html-input-values.md) |
 | --- | ---: |
+
+## References
+
+- [input element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)

@@ -400,3 +400,7 @@ Assemble the full page with one local video, one local audio recording, and one 
 
 | [Previous: Build a Small-Screen Video Showcase](088-build-a-small-screen-video-showcase.md) | [Next: Make HTML Pages Easier for Everyone to Use](090-make-html-pages-easier-for-everyone-to-use.md) |
 | --- | ---: |
+
+## References
+
+- [HTML media elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)

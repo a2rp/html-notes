@@ -306,3 +306,7 @@ Review a page that has a broken skip link, an off-screen link that never appears
 
 | [Previous: Organize Pages with Meaningful Landmarks](093-organize-pages-with-meaningful-landmarks.md) | [Next: Check Color Contrast for Readable Content](095-check-color-contrast-for-readable-content.md) |
 | --- | ---: |
+
+## References
+
+- [Skip navigation links](https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Understanding_WCAG/Keyboard)

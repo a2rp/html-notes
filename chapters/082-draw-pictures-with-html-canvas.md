@@ -368,3 +368,7 @@ Create a canvas and a keyboard-operable button that clears it. Add a second butt
 
 | [Previous: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) | [Next: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) |
 | --- | ---: |
+
+## References
+
+- [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)

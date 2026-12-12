@@ -323,3 +323,7 @@ Build a page with one audio recording and one video. Include controls, captions 
 
 | [Previous: Create Scalable Graphics with SVG](083-create-scalable-graphics-with-svg.md) | [Next: Build a Guided Trail Video Page](085-build-a-guided-trail-video-page.md) |
 | --- | ---: |
+
+## References
+
+- [Audio and video elements](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio)

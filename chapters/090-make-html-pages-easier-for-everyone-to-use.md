@@ -525,3 +525,7 @@ Review one of your earlier HTML pages. Check its language, title, headings, link
 
 | [Previous: Build the Afterdark Observatory Media Guide](089-build-the-afterdark-observatory-media-guide.md) | [Next: Add Helpful ARIA to HTML Interfaces](091-add-helpful-aria-to-html-interfaces.md) |
 | --- | ---: |
+
+## References
+
+- [Web accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility)

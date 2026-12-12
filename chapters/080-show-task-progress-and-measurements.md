@@ -259,3 +259,7 @@ Build a five-step lesson counter with a button. Each click should increase the p
 
 | [Previous: Check Form Entries Before Submission](079-check-form-entries-before-submission.md) | [Next: Reserve a Place on a Guided Bird Walk](081-reserve-a-place-on-a-guided-bird-walk.md) |
 | --- | ---: |
+
+## References
+
+- [progress element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress)

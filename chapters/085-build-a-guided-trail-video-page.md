@@ -313,3 +313,7 @@ Plan a project folder containing an HTML page, two video source files, a poster,
 
 | [Previous: Add Audio and Video to a Web Page](084-add-audio-and-video-to-a-web-page.md) | [Next: Write Captions That Follow a Video](086-write-captions-that-follow-a-video.md) |
 | --- | ---: |
+
+## References
+
+- [Video element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
