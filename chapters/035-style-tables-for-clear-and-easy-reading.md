@@ -412,3 +412,7 @@ Keep the table easy to scan even when no pointer is present. Use color and hover
 
 | [Previous: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) | [Next: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) |
 | --- | ---: |
+
+## References
+
+- [Styling tables](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Tables)

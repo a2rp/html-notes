@@ -479,3 +479,7 @@ Let the table grow with its data. If you use a fixed table layout, make sure the
 
 | [Previous: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) | [Next: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) |
 | --- | ---: |
+
+## References
+
+- [CSS table layout](https://developer.mozilla.org/en-US/docs/Web/CSS/table-layout)

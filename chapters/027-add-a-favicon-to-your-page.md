@@ -304,3 +304,7 @@ Use a small set of shapes and colors. Keep the icon files named clearly, check e
 
 | [Previous: Choose Images for Different Screens](026-choose-images-for-different-screens.md) | [Next: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) |
 | --- | ---: |
+
+## References
+
+- [Favicon guide](https://developer.mozilla.org/en-US/docs/Glossary/Favicon)

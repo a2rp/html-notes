@@ -333,3 +333,7 @@ Keep the title and visible heading related, but do not assume they have to use e
 
 | [Previous: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) | [Next: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) |
 | --- | ---: |
+
+## References
+
+- [title element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/title)

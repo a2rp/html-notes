@@ -318,3 +318,7 @@ Build a small page with a heading, two links, a form field, and one informationa
 
 | [Previous: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) | [Next: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) |
 | --- | ---: |
+
+## References
+
+- [Global attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes)

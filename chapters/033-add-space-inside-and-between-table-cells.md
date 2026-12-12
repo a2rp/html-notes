@@ -448,3 +448,7 @@ Use enough space to make each entry easy to read. If you choose separate cell bo
 
 | [Previous: Label Table Data with Clear Headers](032-label-table-data-with-clear-headers.md) | [Next: Span Related Table Cells with Care](034-span-related-table-cells-with-care.md) |
 | --- | ---: |
+
+## References
+
+- [CSS border-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing)

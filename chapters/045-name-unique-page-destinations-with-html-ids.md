@@ -269,3 +269,7 @@ Create a paragraph with the ID `status-message`. Write a small JavaScript snippe
 
 | [Previous: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) | [Next: Build a City Nature Walks Landing Page](046-build-a-city-nature-walks-landing-page.md) |
 | --- | ---: |
+
+## References
+
+- [id global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id)

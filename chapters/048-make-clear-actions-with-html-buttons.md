@@ -277,3 +277,7 @@ Create a form with a date field and a submit button associated with it. Place th
 
 | [Previous: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) | [Next: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) |
 | --- | ---: |
+
+## References
+
+- [button element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button)

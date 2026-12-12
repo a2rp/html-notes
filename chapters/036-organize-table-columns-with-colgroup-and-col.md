@@ -538,3 +538,7 @@ Check that the column definitions line up with all four table columns. Try a lon
 
 | [Previous: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) | [Next: Group Related Information into Clear HTML Lists](037-group-related-information-into-clear-html-lists.md) |
 | --- | ---: |
+
+## References
+
+- [colgroup element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/colgroup)

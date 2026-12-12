@@ -389,3 +389,7 @@ Use clear labels and keep each value under the heading it belongs to. Read each 
 
 | [Previous: Write Clear Titles for Web Pages](028-write-clear-titles-for-web-pages.md) | [Next: Give HTML Tables Clear Borders](030-give-html-tables-clear-borders.md) |
 | --- | ---: |
+
+## References
+
+- [HTML table element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table)

@@ -502,3 +502,7 @@ Make sure the setup order is meaningful, the equipment can be gathered in any or
 
 | [Previous: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) | [Next: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) |
 | --- | ---: |
+
+## References
+
+- [Ordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ol)

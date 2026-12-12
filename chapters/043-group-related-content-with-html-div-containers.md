@@ -330,3 +330,7 @@ Review a page you made earlier. Remove any `<div>` that has no grouping or styli
 
 | [Previous: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) | [Next: Reuse Styles with HTML Classes](044-reuse-styles-with-html-classes.md) |
 | --- | ---: |
+
+## References
+
+- [div element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)

@@ -540,3 +540,7 @@ Check that no list implies a sequence or ranking. Keep each nested list inside i
 
 | [Previous: Group Related Information into Clear HTML Lists](037-group-related-information-into-clear-html-lists.md) | [Next: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) |
 | --- | ---: |
+
+## References
+
+- [Unordered list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul)

@@ -468,3 +468,7 @@ Keep the HTML meaningful before styling it. Then adjust border width, style, col
 
 | [Previous: Organize Information in HTML Tables](029-organize-information-in-html-tables.md) | [Next: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) |
 | --- | ---: |
+
+## References
+
+- [CSS border property](https://developer.mozilla.org/en-US/docs/Web/CSS/border)

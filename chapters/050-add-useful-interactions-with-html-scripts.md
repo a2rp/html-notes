@@ -351,3 +351,7 @@ Create a notice area that begins with helpful static text. Add a button that cha
 
 | [Previous: Show Another Page with HTML Iframes](049-show-another-page-with-html-iframes.md) | [Next: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) |
 | --- | ---: |
+
+## References
+
+- [script element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)

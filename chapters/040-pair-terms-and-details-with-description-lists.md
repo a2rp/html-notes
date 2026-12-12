@@ -423,3 +423,7 @@ Check that every value belongs to the correct term and that your page still read
 
 | [Previous: Number Steps with Meaningful Ordered Lists](039-number-steps-with-meaningful-ordered-lists.md) | [Next: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) |
 | --- | ---: |
+
+## References
+
+- [Description list](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl)

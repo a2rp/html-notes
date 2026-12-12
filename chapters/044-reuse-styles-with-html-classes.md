@@ -361,3 +361,7 @@ Build a reading card with a heading, description, and link. Use one shared card 
 
 | [Previous: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) | [Next: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) |
 | --- | ---: |
+
+## References
+
+- [class global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/class)

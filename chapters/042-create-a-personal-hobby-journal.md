@@ -540,3 +540,7 @@ Copy the full example into `index.html`. Then edit the title, hobby details, rou
 
 | [Previous: Build a Coastal Cafe Page for Tamarind and Tide](041-build-tamarind-and-tide-cafe-page.md) | [Next: Group Related Content with HTML Div Containers](043-group-related-content-with-html-div-containers.md) |
 | --- | ---: |
+
+## References
+
+- [HTML structure](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

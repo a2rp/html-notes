@@ -408,3 +408,7 @@ Make sure every number has a clear heading. Read each row from left to right and
 
 | [Previous: Set Comfortable Sizes for HTML Tables](031-set-comfortable-sizes-for-html-tables.md) | [Next: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) |
 | --- | ---: |
+
+## References
+
+- [Table headers](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th)

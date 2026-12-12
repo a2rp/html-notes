@@ -331,3 +331,7 @@ Make a checklist for a proposed external iframe. Include its source, title, resp
 
 | [Previous: Make Clear Actions with HTML Buttons](048-make-clear-actions-with-html-buttons.md) | [Next: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) |
 | --- | ---: |
+
+## References
+
+- [iframe element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)

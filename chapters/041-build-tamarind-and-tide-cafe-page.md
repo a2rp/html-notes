@@ -914,3 +914,7 @@ Copy this complete HTML document into `tamarind-and-tide/index.html`:
 
 | [Previous: Pair Terms and Details with Description Lists](040-pair-terms-and-details-with-description-lists.md) | [Next: Create a Personal Hobby Journal](042-create-a-personal-hobby-journal.md) |
 | --- | ---: |
+
+## References
+
+- [HTML semantic elements](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)

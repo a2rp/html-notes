@@ -374,3 +374,7 @@ Use original or properly licensed image files. Keep each set of alternatives foc
 
 | [Previous: Set Background Images with CSS](025-set-background-images-with-css.md) | [Next: Give Your Site a Recognizable Tab Icon](027-add-a-favicon-to-your-page.md) |
 | --- | ---: |
+
+## References
+
+- [picture element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)

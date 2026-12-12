@@ -746,3 +746,7 @@ h1 {
 
 | [Previous: Name Unique Page Destinations with HTML IDs](045-name-unique-page-destinations-with-html-ids.md) | [Next: Set Shared Behavior with HTML Global Attributes](047-set-shared-behavior-with-html-global-attributes.md) |
 | --- | ---: |
+
+## References
+
+- [HTML semantic elements](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)

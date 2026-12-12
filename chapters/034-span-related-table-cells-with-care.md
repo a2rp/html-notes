@@ -373,3 +373,7 @@ Draw the table grid before writing the final rows. For every row, count occupied
 
 | [Previous: Add Space Inside and Between Table Cells](033-add-space-inside-and-between-table-cells.md) | [Next: Style Tables for Clear and Easy Reading](035-style-tables-for-clear-and-easy-reading.md) |
 | --- | ---: |
+
+## References
+
+- [Table cells and spans](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td)

@@ -559,3 +559,7 @@ Before finishing, check that the item order matters only in the ordered list, th
 
 | [Previous: Organize Table Columns with colgroup and col](036-organize-table-columns-with-colgroup-and-col.md) | [Next: Present Collections with Clear Unordered Lists](038-present-collections-with-clear-unordered-lists.md) |
 | --- | ---: |
+
+## References
+
+- [HTML lists](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ul)
