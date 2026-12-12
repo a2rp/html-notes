@@ -310,3 +310,7 @@ Review a page that uses repeated `&nbsp;` references for spacing. Replace the vi
 
 | [Previous: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) | [Next: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) |
 | --- | ---: |
+
+## References
+
+- [HTML character references](https://developer.mozilla.org/en-US/docs/Glossary/Character_reference)

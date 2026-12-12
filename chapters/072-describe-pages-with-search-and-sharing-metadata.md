@@ -312,3 +312,7 @@ Build a complete HTML page head for a local event. Include charset, viewport, a 
 
 | [Previous: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) | [Next: Collect User Input with HTML Forms](073-collect-user-input-with-html-forms.md) |
 | --- | ---: |
+
+## References
+
+- [Meta element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta)

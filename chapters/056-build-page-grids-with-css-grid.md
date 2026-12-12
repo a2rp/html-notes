@@ -541,3 +541,7 @@ Build a page with a two-column main layout, a responsive card gallery, and a nav
 
 | [Previous: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) | [Next: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) |
 | --- | ---: |
+
+## References
+
+- [CSS Grid layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout)

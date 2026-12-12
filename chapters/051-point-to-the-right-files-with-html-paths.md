@@ -377,3 +377,7 @@ Create a stylesheet in a nested `styles/` folder and place an image in a sibling
 
 | [Previous: Add Useful Interactions with HTML Scripts](050-add-useful-interactions-with-html-scripts.md) | [Next: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) |
 | --- | ---: |
+
+## References
+
+- [HTML links and URLs](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links)

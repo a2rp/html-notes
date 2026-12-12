@@ -293,3 +293,7 @@ Create a full event page with one main document language, at least two sections 
 
 | [Previous: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) | [Next: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) |
 | --- | ---: |
+
+## References
+
+- [lang global attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/lang)

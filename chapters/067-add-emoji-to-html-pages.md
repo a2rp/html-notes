@@ -356,3 +356,7 @@ Create a page that shows a skin-tone sequence, a flag, and a joined family seque
 
 | [Previous: Add Useful Symbols to HTML Text](066-add-useful-symbols-to-html-text.md) | [Next: Choose a Character Encoding for HTML](068-choose-a-character-encoding-for-html.md) |
 | --- | ---: |
+
+## References
+
+- [Emoji and Unicode](https://developer.mozilla.org/en-US/docs/Glossary/Emoji)

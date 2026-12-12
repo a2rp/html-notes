@@ -387,3 +387,7 @@ Build a page with one story image, a set of three content cards, and a sidebar. 
 
 | [Previous: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) | [Next: Arrange Page Content with Flexbox](055-arrange-page-content-with-flexbox.md) |
 | --- | ---: |
+
+## References
+
+- [CSS float](https://developer.mozilla.org/en-US/docs/Web/CSS/float)

@@ -293,3 +293,7 @@ Create a symbol page with direct Unicode characters and character references. Op
 
 | [Previous: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) | [Next: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) |
 | --- | ---: |
+
+## References
+
+- [HTML entities](https://developer.mozilla.org/en-US/docs/Glossary/Character_reference)

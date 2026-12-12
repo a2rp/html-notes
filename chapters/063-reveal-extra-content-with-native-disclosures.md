@@ -444,3 +444,7 @@ Build a small FAQ and test it with a keyboard. Make sure each summary clearly de
 
 | [Previous: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) | [Next: Write HTML That Reads Clearly](064-write-html-that-reads-clearly.md) |
 | --- | ---: |
+
+## References
+
+- [details element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)

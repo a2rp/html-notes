@@ -325,3 +325,7 @@ Create a page with three intentionally incorrect URL examples: an unencoded ampe
 
 | [Previous: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) | [Next: Help HTML Pages Load Efficiently](071-help-html-pages-load-efficiently.md) |
 | --- | ---: |
+
+## References
+
+- [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent)

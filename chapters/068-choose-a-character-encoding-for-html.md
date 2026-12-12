@@ -236,3 +236,7 @@ Create an HTML page with a correct doctype, a root language, a UTF-8 declaration
 
 | [Previous: Add Emoji to HTML Pages](067-add-emoji-to-html-pages.md) | [Next: Describe Language and Text Direction in HTML](069-describe-language-and-text-direction-in-html.md) |
 | --- | ---: |
+
+## References
+
+- [HTML character encoding](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta)

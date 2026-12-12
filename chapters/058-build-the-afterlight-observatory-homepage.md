@@ -1091,3 +1091,7 @@ h3 {
 
 | [Previous: Let Pages Adapt to Every Screen](057-let-pages-adapt-to-every-screen.md) | [Next: Present Code and Computer Input Clearly](059-present-code-and-computer-input-clearly.md) |
 | --- | ---: |
+
+## References
+
+- [HTML structure](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

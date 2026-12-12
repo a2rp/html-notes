@@ -292,3 +292,7 @@ Review a sample form that sends a password using GET, opens the response in a ne
 
 | [Previous: Collect User Input with HTML Forms](073-collect-user-input-with-html-forms.md) | [Next: Choose the Right HTML Form Elements](075-choose-the-right-html-form-elements.md) |
 | --- | ---: |
+
+## References
+
+- [Form element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)

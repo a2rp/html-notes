@@ -411,3 +411,7 @@ Start with a form that has unlabeled controls, an ungrouped set of radio buttons
 
 | [Previous: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) | [Next: Choose the Right HTML Input Type](076-choose-the-right-html-input-type.md) |
 | --- | ---: |
+
+## References
+
+- [Form controls](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form)

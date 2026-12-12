@@ -307,3 +307,7 @@ Create a small example with a base URL and three relative links. Write the full 
 
 | [Previous: Point to the Right Files with HTML Paths](051-point-to-the-right-files-with-html-paths.md) | [Next: Organize a Page with Semantic HTML Layouts](053-organize-a-page-with-semantic-html-layouts.md) |
 | --- | ---: |
+
+## References
+
+- [Head element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/head)

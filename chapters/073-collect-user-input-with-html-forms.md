@@ -355,3 +355,7 @@ Start with a form that uses placeholder text instead of labels and has controls 
 
 | [Previous: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) | [Next: Configure Form Submissions with HTML Attributes](074-configure-form-submissions-with-html-attributes.md) |
 | --- | ---: |
+
+## References
+
+- [HTML forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)

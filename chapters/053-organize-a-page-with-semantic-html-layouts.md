@@ -497,3 +497,7 @@ Create a page with a navigation row, a main and aside layout, and a card collect
 
 | [Previous: Prepare a Clear Document with HTML Head Elements](052-prepare-a-clear-document-with-html-head-elements.md) | [Next: Arrange Content with CSS Floats](054-arrange-content-with-css-floats.md) |
 | --- | ---: |
+
+## References
+
+- [HTML semantic elements](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)

@@ -410,3 +410,7 @@ Build a one-page field guide using semantic elements. Apply lowercase names, quo
 
 | [Previous: Reveal Extra Content with Native Disclosures](063-reveal-extra-content-with-native-disclosures.md) | [Next: Show Special Characters with HTML Entities](065-show-special-characters-with-html-entities.md) |
 | --- | ---: |
+
+## References
+
+- [HTML best practices](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

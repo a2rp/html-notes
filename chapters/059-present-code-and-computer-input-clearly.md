@@ -345,3 +345,7 @@ Create a small code handbook with an inline example, two multi-line examples, a 
 
 | [Previous: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) | [Next: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) |
 | --- | ---: |
+
+## References
+
+- [code element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code)

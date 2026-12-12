@@ -1263,3 +1263,7 @@ Choose a different subject for the journal and create a consistent design system
 
 | [Previous: Give Page Content Clear Meaning with Semantic HTML](060-give-page-content-clear-meaning-with-semantic-html.md) | [Next: Open Focused Dialogs with HTML](062-open-focused-dialogs-with-html.md) |
 | --- | ---: |
+
+## References
+
+- [Structuring content with HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

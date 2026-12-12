@@ -344,3 +344,7 @@ Choose a page you have built and inspect its resource list. Identify the largest
 
 | [Previous: Encode Data Safely in URLs](070-encode-data-safely-in-urls.md) | [Next: Describe Pages with Search and Sharing Metadata](072-describe-pages-with-search-and-sharing-metadata.md) |
 | --- | ---: |
+
+## References
+
+- [Web performance](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance)

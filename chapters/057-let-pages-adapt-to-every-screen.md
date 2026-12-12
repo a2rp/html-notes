@@ -436,3 +436,7 @@ Take a page you have already built and test it at narrow, medium, and wide width
 
 | [Previous: Build Page Grids with CSS Grid](056-build-page-grids-with-css-grid.md) | [Next: Build the Afterlight Observatory Homepage](058-build-the-afterlight-observatory-homepage.md) |
 | --- | ---: |
+
+## References
+
+- [Responsive design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)
