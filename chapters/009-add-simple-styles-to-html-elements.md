@@ -496,3 +496,7 @@ The CSS property and value use a colon, and separate declarations use semicolons
 
 | [Previous: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) | [Next: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) |
 | --- | ---: |
+
+## References
+
+- [CSS first steps](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Getting_started)

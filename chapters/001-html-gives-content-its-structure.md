@@ -420,3 +420,7 @@ Read this fragment and answer the questions below it:
 
 | [All chapters](./) | [Next: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) |
 | --- | ---: |
+
+## References
+
+- [HTML: HyperText Markup Language](https://developer.mozilla.org/en-US/docs/Web/HTML)

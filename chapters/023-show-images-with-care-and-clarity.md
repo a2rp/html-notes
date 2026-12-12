@@ -405,3 +405,7 @@ Use image files that you are allowed to use. Check every image path in the brows
 
 | [Previous: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) | [Next: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) |
 | --- | ---: |
+
+## References
+
+- [Image element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img)

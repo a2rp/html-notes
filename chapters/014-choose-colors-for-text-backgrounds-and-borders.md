@@ -424,3 +424,7 @@ Use your own color choices and wording. Check the page on both light and dark pa
 
 | [Previous: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) | [Next: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) |
 | --- | ---: |
+
+## References
+
+- [CSS colors](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)

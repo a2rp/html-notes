@@ -422,3 +422,7 @@ Use your own name, colors, and wording. Check the page in a browser and confirm 
 
 | [Previous: Mix Red, Green, and Blue into CSS Colors](015-mix-red-green-and-blue-into-css-colors.md) | [Next: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) |
 | --- | ---: |
+
+## References
+
+- [Hexadecimal color values](https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color)

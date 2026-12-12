@@ -327,3 +327,7 @@ Use original section names such as garden map, quiet hours, plant care, accessib
 
 | [Previous: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) | [Next: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) |
 | --- | ---: |
+
+## References
+
+- [URL fragments](https://developer.mozilla.org/en-US/docs/Web/URI/Reference/Fragment)

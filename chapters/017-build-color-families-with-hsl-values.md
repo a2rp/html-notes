@@ -367,3 +367,7 @@ Use original labels and wording. Compare the paired examples and explain which H
 
 | [Previous: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) | [Next: Connect HTML Pages to CSS](018-connect-html-pages-to-css-stylesheets.md) |
 | --- | ---: |
+
+## References
+
+- [HSL color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl)

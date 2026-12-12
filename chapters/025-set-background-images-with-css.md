@@ -435,3 +435,7 @@ Use an original or properly licensed image and keep it in your project. If the i
 
 | [Previous: Make Parts of an Image Clickable](024-make-parts-of-an-image-clickable.md) | [Next: Choose Images for Different Screens](026-choose-images-for-different-screens.md) |
 | --- | ---: |
+
+## References
+
+- [CSS background images](https://developer.mozilla.org/en-US/docs/Web/CSS/background-image)

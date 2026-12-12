@@ -368,3 +368,7 @@ Use an image whose regions are easy to identify. Measure the hotspot boundaries 
 
 | [Previous: Show Images with Care and Clarity](023-show-images-with-care-and-clarity.md) | [Next: Set Background Images with CSS](025-set-background-images-with-css.md) |
 | --- | ---: |
+
+## References
+
+- [Image maps](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/map)

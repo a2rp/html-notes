@@ -412,3 +412,7 @@ Open the page in a browser and confirm which content appears. Then inspect the s
 
 | [Previous: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) | [Next: Choose Colors for Text, Backgrounds, and Borders](014-choose-colors-for-text-backgrounds-and-borders.md) |
 | --- | ---: |
+
+## References
+
+- [HTML comments](https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Comments)

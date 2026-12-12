@@ -407,3 +407,7 @@ After writing the page, list each formatting element you used and explain what i
 
 | [Previous: Build a Cafe Homepage for Nila Courtyard](010-build-nila-courtyard-homepage.md) | [Next: Use HTML Elements for Quotes, Credits, and Contact Details](012-mark-quotes-credits-and-contact-details.md) |
 | --- | ---: |
+
+## References
+
+- [Text-level semantics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features)

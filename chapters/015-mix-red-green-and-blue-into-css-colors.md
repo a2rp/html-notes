@@ -379,3 +379,7 @@ Use your own palette labels and page wording. Place some transparent swatches ov
 
 | [Previous: Choose Colors for Text, Backgrounds, and Borders](014-choose-colors-for-text-backgrounds-and-borders.md) | [Next: Read and Build Hexadecimal Colors](016-read-and-build-hexadecimal-colors.md) |
 | --- | ---: |
+
+## References
+
+- [RGB color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/rgb)

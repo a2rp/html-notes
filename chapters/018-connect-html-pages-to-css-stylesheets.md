@@ -471,3 +471,7 @@ Suggested page topics include a plant observation, a weather log, a bird list, a
 
 | [Previous: Build Color Families with HSL Values](017-build-color-families-with-hsl-values.md) | [Next: Build a Home for Original Words](019-build-a-home-for-original-words.md) |
 | --- | ---: |
+
+## References
+
+- [External stylesheets](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/link)

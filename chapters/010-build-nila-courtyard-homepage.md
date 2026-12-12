@@ -1130,3 +1130,7 @@ Keep one `h1`, write descriptive link text, keep the mobile layout, and make cle
 
 | [Previous: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) | [Next: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) |
 | --- | ---: |
+
+## References
+
+- [HTML structure guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

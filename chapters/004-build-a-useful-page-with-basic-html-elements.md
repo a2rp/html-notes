@@ -286,3 +286,7 @@ One answer is:
 
 | [Previous: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) | [Next: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) |
 | --- | ---: |
+
+## References
+
+- [HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)

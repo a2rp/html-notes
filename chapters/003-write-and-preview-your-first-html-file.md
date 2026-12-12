@@ -211,3 +211,7 @@ Inspect the filename shown by your file manager or editor. Make sure it is reall
 
 | [Previous: Practice Building and Reading an HTML Page](002-practice-building-and-reading-an-html-page.md) | [Next: Build a Useful Page with Basic HTML Elements](004-build-a-useful-page-with-basic-html-elements.md) |
 | --- | ---: |
+
+## References
+
+- [Getting started with HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax)

@@ -563,3 +563,7 @@ The source line breaks in the first two sentences do not guarantee separate visi
 
 | [Previous: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) | [Next: Add Simple Styles to HTML Elements](009-add-simple-styles-to-html-elements.md) |
 | --- | ---: |
+
+## References
+
+- [Paragraphs and headings](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p)

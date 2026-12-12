@@ -316,3 +316,7 @@ Try to answer without looking at the solutions:
 
 | [Previous: HTML Gives Content Its Structure](001-html-gives-content-its-structure.md) | [Next: Write and Preview Your First HTML File](003-write-and-preview-your-first-html-file.md) |
 | --- | --- |
+
+## References
+
+- [HTML basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content)

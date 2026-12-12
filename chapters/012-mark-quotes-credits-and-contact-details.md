@@ -371,3 +371,7 @@ Use your own names and sentences. Check that each element describes the content 
 
 | [Previous: Give Words Meaning with HTML Text Formatting](011-give-words-meaning-with-html-text-formatting.md) | [Next: Leave Clear Notes in HTML with Comments](013-leave-clear-notes-in-html-with-comments.md) |
 | --- | ---: |
+
+## References
+
+- [Block quotation element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/blockquote)

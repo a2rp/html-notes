@@ -518,3 +518,7 @@ Test every path by opening the pages from your project folder. Check every secti
 
 | [Previous: Build a Home for Original Words](019-build-a-home-for-original-words.md) | [Next: Give Links Clear Colors for Every State](021-give-links-clear-colors-for-every-state.md) |
 | --- | ---: |
+
+## References
+
+- [Anchor element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a)

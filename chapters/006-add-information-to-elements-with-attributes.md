@@ -468,3 +468,7 @@ The page language belongs on the `html` element. Each attribute belongs inside i
 
 | [Previous: Understand HTML Elements and Nesting](005-understand-html-elements-and-nesting.md) | [Next: Build a Clear Page Outline with Headings](007-build-a-clear-page-outline-with-headings.md) |
 | --- | ---: |
+
+## References
+
+- [HTML attributes](https://developer.mozilla.org/en-US/docs/Glossary/Attribute)

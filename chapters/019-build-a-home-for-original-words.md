@@ -817,3 +817,7 @@ Copy this code into `small-signal/index.html`, save the file, and open it in a b
 
 | [Previous: Connect HTML Pages to CSS Stylesheets](018-connect-html-pages-to-css-stylesheets.md) | [Next: All chapters](./) |
 | --- | ---: |
+
+## References
+
+- [HTML semantic structure](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)

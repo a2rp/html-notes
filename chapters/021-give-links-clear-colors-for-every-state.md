@@ -466,3 +466,7 @@ Use your own palette and write link labels that name the destination. Check the 
 
 | [Previous: Connect Pages with Clear HTML Links](020-connect-pages-with-clear-html-links.md) | [Next: Jump to the Right Place with Page Bookmarks](022-jump-to-the-right-place-with-page-bookmarks.md) |
 | --- | ---: |
+
+## References
+
+- [CSS pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes)

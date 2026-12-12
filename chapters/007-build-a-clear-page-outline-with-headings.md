@@ -435,3 +435,7 @@ The `h1` introduces the page. `Garden beds` and `Watering` are peer sections, so
 
 | [Previous: Add Information to Elements with Attributes](006-add-information-to-elements-with-attributes.md) | [Next: Write Readable Paragraphs and Line Breaks](008-write-readable-paragraphs-and-line-breaks.md) |
 | --- | ---: |
+
+## References
+
+- [HTML headings](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/Heading_Elements)
